@@ -9,7 +9,7 @@
   "use strict";
 
   function r2(v) { return Math.round((v + 1e-9) * 100) / 100; }
-  function money(v) { return (v < 0 ? "-$" : "$") + Math.abs(v).toFixed(2); }
+  function money(v) { if (Math.abs(v) < 0.005) v = 0; return (v < 0 ? "-$" : "$") + Math.abs(v).toFixed(2); }
   function neg(v) { return "-$" + Math.abs(v).toFixed(2); }
   function pct(v) { return (isFinite(v) ? v : 0).toFixed(1) + "%"; }
 
@@ -32,7 +32,7 @@
     } else {
       if (revenue <= 0) v = { label: "Enter a price to see the verdict", cls: "warn", reason: "The verdict appears as soon as there is revenue to judge." };
       else if (profit < 0) v = { label: "✕ Losing money", cls: "neg", reason: "Fees and your costs exceed the revenue on this sale — raise the price or cut costs." };
-      else if (margin >= 40) v = { label: "✓ Strong Healthy Margin (40%+)", cls: "pos", reason: "A comfortable buffer: after fees and costs, at least 40% of the revenue stays as profit." };
+      else if (margin >= 40) v = { label: "✓ Strong, healthy margin (40%+)", cls: "pos", reason: "A comfortable buffer: after fees and costs, at least 40% of the revenue stays as profit." };
       else if (margin >= 20) v = { label: "✓ Healthy margin", cls: "pos", reason: "A solid buffer after fees and costs — below the 40%+ top band, but comfortably profitable." };
       else if (margin >= 10) v = { label: "◐ Thin margin", cls: "warn", reason: "Profitable, but fees and costs take most of the revenue — a small cost rise can erase this profit." };
       else v = { label: "◐ Very thin margin", cls: "warn", reason: "Barely profitable: almost all of the revenue goes to fees and costs, so any extra cost tips this sale into a loss." };

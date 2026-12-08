@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/ai-api-cost-calculator/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/ai-api-cost-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=polish20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=polish20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="AI APIコスト計算機 — リクエスト数とトークン数から月額を計算 | Fee Calculator Suite">
@@ -70,8 +70,8 @@
 </div>
 <h2>単価表で比べる</h2>
 <p>モデルごとの単価と注記は<a href="/ja/software/ai-api/">AI API料金比較ハブ</a>と各社のページ（<a href="/ja/software/openai-api-pricing/">OpenAI</a>・<a href="/ja/software/claude-api-pricing/">Claude</a>・<a href="/ja/software/gemini-api-pricing/">Gemini</a>）にあります。仕組みの解説は<a href="/ja/software/guides/ai-api-pricing-explained/">AI API料金の仕組み</a>へ。</p>
-<script src="/assets/saas-data.js?v=copy20261208"></script>
-<script src="/assets/pricing.js?v=copy20261208"></script>
+<script src="/assets/saas-data.js?v=polish20261208"></script>
+<script src="/assets/pricing.js?v=polish20261208"></script>
 <script>
 (function(){
 var JA = document.documentElement.lang === 'ja';
@@ -100,6 +100,7 @@ var qs = new URLSearchParams(location.search);
 ['requests', 'tin', 'tout', 'cache'].forEach(function(k){ var v = qs.get(k); if (v !== null && v !== '' && !isNaN(+v)) state[k] = +v; });
 if (qs.get('mode') === 'batch' || qs.get('mode') === 'standard') state.mode = qs.get('mode');
 function el(id){ return document.getElementById(id); }
+function dispName(n){ return JA ? n.replace(' (>100K prompts)', '（プロンプト10万トークン超）') : n.replace(' (>100K prompts)', ' (prompts over 100K tokens)'); }
 function fmt(n){ return E.fmt(n); }
 function rates(m){
   if (state.mode === 'batch') return [m.batch_input_per_1m, m.batch_cached_input_per_1m, m.batch_output_per_1m];
@@ -110,7 +111,7 @@ function cost(m, req, override){ return E.aiModelCost(m, req || state.requests, 
 function rowHtml(item){
   var m = item.m, r = rates(m), c = item.cost;
   var note = (!c && state.mode === 'batch') ? '<br><span class="hint">' + S.noBatch + '</span>' : '';
-  return '<tr><td>' + m.name + '<br><span class="hint">' + D[item.pid].name + '</span>' + note + '</td>' +
+  return '<tr><td>' + dispName(m.name) + '<br><span class="hint">' + D[item.pid].name + '</span>' + note + '</td>' +
     '<td class="num">' + rateTxt(r[0]) + '</td><td class="num">' + rateTxt(r[1]) + '</td><td class="num">' + rateTxt(r[2]) + '</td>' +
     '<td class="num">' + (c ? fmt(c.per1k) : '—') + '</td><td class="num">' + (c ? fmt(c.monthly) : '—') + '</td><td class="num">' + (c ? fmt(c.annual) : '—') + '</td></tr>';
 }
@@ -133,9 +134,9 @@ function render(){
     var min = priced[0].cost.monthly;
     var tied = priced.filter(function(i){ return Math.abs(i.cost.monthly - min) < 0.01; });
     if (tied.length > 1) {
-      v.innerHTML = '<strong>' + tied.map(function(i){ return i.m.name; }).join(' · ') + '</strong> ' + S.tie + ' — ' + fmt(min) + (JA ? '／月（この設定）。' : '/month at these settings.');
+      v.innerHTML = '<strong>' + tied.map(function(i){ return dispName(i.m.name); }).join(' · ') + '</strong> ' + S.tie + ' — ' + fmt(min) + (JA ? '／月（この設定）。' : '/month at these settings.');
     } else {
-      v.innerHTML = '<strong>' + priced[0].m.name + '</strong> ' + S.cheapest + ' ' + S.atSettings + fmt(min) + S.perMonth + (JA ? '。' : '.');
+      v.innerHTML = '<strong>' + dispName(priced[0].m.name) + '</strong> ' + S.cheapest + ' ' + S.atSettings + fmt(min) + S.perMonth + (JA ? '。' : '.');
     }
   } else { v.innerHTML = ''; }
   el('ai-batchnote').style.display = (state.mode === 'batch' && cur.some(function(i){ return !i.cost; })) ? '' : 'none';
@@ -143,13 +144,13 @@ function render(){
   var alt = priced.map(function(i){ return { m: i.m, now: i.cost, alt: i.m.scheduled_change ? cost(i.m, state.requests, i.m.scheduled_change) : i.cost }; });
   alt.forEach(function(a){
     if (a.m.scheduled_change && a.alt && Math.abs(a.alt.monthly - a.now.monthly) > 0.005) {
-      notes.push(S.schedNote.replace('{d}', a.m.scheduled_change.effective_date).replace('{n}', a.m.name).replace('{v}', fmt(a.alt.monthly)));
+      notes.push(S.schedNote.replace('{d}', a.m.scheduled_change.effective_date).replace('{n}', dispName(a.m.name)).replace('{v}', fmt(a.alt.monthly)));
     }
   });
   if (priced.length && alt.length) {
     var altSorted = alt.slice().sort(function(a, b){ return (a.alt ? a.alt.monthly : 1e18) - (b.alt ? b.alt.monthly : 1e18); });
     if (altSorted[0].alt && altSorted[0].m.name !== priced[0].m.name) {
-      notes.push(S.schedFlip.replace('{n}', altSorted[0].m.name));
+      notes.push(S.schedFlip.replace('{n}', dispName(altSorted[0].m.name)));
     }
   }
   el('ai-scheduled').innerHTML = notes.length ? '<p class="hint">' + notes.join('<br>') + '</p>' : '';
@@ -157,7 +158,7 @@ function render(){
   if (top.length) {
     var head = '<tr><th>' + S.model + '</th>' + factors.map(function(f){ return '<th class="num">' + Math.round(state.requests * f).toLocaleString('en-US') + ' ' + S.requests + '</th>'; }).join('') + '</tr>';
     var rows = top.map(function(i){
-      return '<tr><td>' + i.m.name + '</td>' + factors.map(function(f){ var c = cost(i.m, Math.round(state.requests * f)); return '<td class="num">' + (c ? fmt(c.monthly) : '—') + '</td>'; }).join('') + '</tr>';
+      return '<tr><td>' + dispName(i.m.name) + '</td>' + factors.map(function(f){ var c = cost(i.m, Math.round(state.requests * f)); return '<td class="num">' + (c ? fmt(c.monthly) : '—') + '</td>'; }).join('') + '</tr>';
     }).join('');
     el('ai-scale').innerHTML = '<h2>' + S.scaleHead + '</h2><table class="fees">' + head + rows + '</table>';
   } else { el('ai-scale').innerHTML = ''; }
@@ -250,7 +251,7 @@ render();
 <p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
 <p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=copy20261208" defer></script>
-<script src="/assets/events.js?v=copy20261208" defer></script>
+<script src="/assets/nav.js?v=polish20261208" defer></script>
+<script src="/assets/events.js?v=polish20261208" defer></script>
 </body>
 </html>

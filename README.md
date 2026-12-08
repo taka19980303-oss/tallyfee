@@ -6,7 +6,7 @@
 - 料率・価格はすべて各プラットフォーム／ベンダーの公式ページで確認済みのものだけを実装。確認できないものは推測で入れていない。確認日は各ページに明記。
 - 全ページに英日ツインがある（`/ja/` 以下）。ソフトウェアセクションは生成、残りは手書き（後述）。
 
-## 構成一覧（111ページ = sitemap 110 URL + 404）
+## 構成一覧（133ページ = sitemap 132 URL + 404）
 
 ### マーケットプレイス（手書き、EN/JA）
 | パス | 内容 |
@@ -60,11 +60,13 @@
 
 ## キャッシュとアセットトークン（重要）
 
-Cloudflare は style.css 等を max-age 14400（4時間）でキャッシュするため、**全アセットURLに `?v=<トークン>` を付けている**。現在のトークンは **`logo20261208`**（2026-12-08 ロゴ刷新時）。CSS/JS を1文字でも変えたら、トークンを新しい値に全ページ＋gen.py テンプレートで一括置換すること（漏れると古いJS/CSSが訪問者のキャッシュに残る。過去に実際に踏んだ事故パターン）。
+Cloudflare は style.css 等を max-age 14400（4時間）でキャッシュするため、**全アセットURLに `?v=<トークン>` を付けている**。現在のトークンは **`polish20261208`**（2026-12-08 監査パス時）。CSS/JS を1文字でも変えたら、トークンを新しい値に全ページ＋gen.py テンプレートで一括置換すること（漏れると古いJS/CSSが訪問者のキャッシュに残る。過去に実際に踏んだ事故パターン）。
 
 ```bash
 grep -rho '?v=[a-zA-Z0-9]*' . | sort | uniq -c   # 1種類だけになっていること
 ```
+
+`sitemap.xml` の lastmod は `~/workspace/tallyfee-saas-build/update-sitemap.py` が本文ハッシュで管理する。ハッシュ計算からは `?v=` トークンを除外してある（2026-12-08）ので、トークン更新だけでは全URLの lastmod は動かない。本文を変えたページだけが当日付になる。push前に必ず実行すること。
 
 ## デプロイ手順
 
@@ -76,10 +78,10 @@ grep -rho '?v=[a-zA-Z0-9]*' . | sort | uniq -c   # 1種類だけになってい�
 
 | ツール | 内容 |
 |---|---|
-| `audit_links.py` | 全ページのリンク・ID・構造監査（107ページ 0件が合格） |
+| `audit_links.py` | 全ページのリンク・ID・構造監査（133ページ 0件が合格） |
 | `audit2.py` | アンカー・資産・sitemap↔ファイル双射・`_redirects` 対象（TOTAL: 0 が合格。コメント行は読み飛ばす） |
-| `test-engine.js` | ソフトウェア料金エンジン（pricing.js）の回帰テスト 20件 |
-| `test-engines.js` | **マーケットプレイスエンジン（engines.js）の回帰テスト 20件**。下記の期待値を実行可能な形で照合する |
+| `test-engine.js` | ソフトウェア料金エンジン（pricing.js）の回帰テスト 30件 |
+| `test-engines.js` | **マーケットプレイスエンジン（engines.js）の回帰テスト 24件**。下記の期待値を実行可能な形で照合する |
 | `gen.py` | ソフトウェアセクション生成（2026-11-23 にバイトコードから復元・検証済み。経緯は同フォルダの `GEN_PY_RECOVERY.md`）。CTAコンポーネント（`vendor_cta()`）と開示バナー枠（`disclosure_banner()`）もここが単一ソース |
 | `smoke-check.js` | 本番スモークチェック：ライブの engines.js を取得して期待値20件を再実行＋主要ページの料率表記（13.6%等）と想定外リダイレクトを照合する改ざん探知機。push直後と日次で実行 |
 | `pre-push-check.py` | push前のファイル一覧ゲート：0バイト・残置ファイル（*.new等）・許可外拡張子があれば失敗する |
@@ -112,7 +114,7 @@ PASS Reverse price for $50 target = 103.89
 PASS Reverse round-trip profit = 50
 ```
 
-2026-11-23 再実行：test-engines.js 20/20、test-engine.js 20/20、audit_links 0件、audit2 TOTAL: 0。
+2026-12-08 再実行：test-engines.js 24/24、test-engine.js 30/30、audit_links 0件、audit2 TOTAL: 0、pre-push-check OK。
 
 ## 運用ルール
 

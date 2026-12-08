@@ -16,11 +16,11 @@
   function batchRow(name, price, ship, cost, shipcost) {
     var tr = document.createElement("tr");
     tr.innerHTML =
-        '<td data-label="' + (JA ? "商品名" : "Item name") + '"><input class="name b-name" type="text" value=""></td>'
-      + '<td data-label="' + (JA ? "販売価格" : "Sale price") + '"><input class="b-price" type="number" inputmode="decimal" min="0" step="0.01"></td>'
-      + '<td data-label="' + (JA ? "請求送料" : "Shipping charged") + '"><input class="b-ship" type="number" inputmode="decimal" min="0" step="0.01"></td>'
-      + '<td data-label="' + (JA ? "仕入価格" : "Item cost") + '"><input class="b-cost" type="number" inputmode="decimal" min="0" step="0.01"></td>'
-      + '<td data-label="' + (JA ? "実際の送料" : "Actual shipping") + '"><input class="b-shipcost" type="number" inputmode="decimal" min="0" step="0.01"></td>'
+        '<td data-label="' + (JA ? "商品名" : "Item name") + '"><input class="name b-name" type="text" value="" aria-label="'+(JA?"商品名":"Item name")+'"></td>'
+      + '<td data-label="' + (JA ? "販売価格" : "Sale price") + '"><input class="b-price" type="number" inputmode="decimal" min="0" step="0.01" aria-label="'+(JA?"販売価格":"Sale price")+'"></td>'
+      + '<td data-label="' + (JA ? "送料（請求額）" : "Shipping charged") + '"><input class="b-ship" type="number" inputmode="decimal" min="0" step="0.01" aria-label="'+(JA?"送料（請求額）":"Shipping charged")+'"></td>'
+      + '<td data-label="' + (JA ? "仕入れ値" : "Item cost") + '"><input class="b-cost" type="number" inputmode="decimal" min="0" step="0.01" aria-label="'+(JA?"仕入れ値":"Item cost")+'"></td>'
+      + '<td data-label="' + (JA ? "送料（実費）" : "Actual shipping") + '"><input class="b-shipcost" type="number" inputmode="decimal" min="0" step="0.01" aria-label="'+(JA?"送料（実費）":"Actual shipping")+'"></td>'
       + '<td class="num mono" data-label="' + (JA ? "手数料合計" : "Total fees") + '">$0.00</td>'
       + '<td class="num mono" data-label="' + (JA ? "純利益（税引前）" : "Net profit") + '">$0.00</td>'
       + '<td class="num mono" data-label="' + (JA ? "利益率" : "Margin") + '">0%</td>'

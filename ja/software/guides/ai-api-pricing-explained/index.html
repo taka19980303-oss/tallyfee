@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/guides/ai-api-pricing-explained/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/guides/ai-api-pricing-explained/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=polish20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=polish20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="AI API料金の仕組み — トークン・キャッシュ・バッチ割引を解説 | Fee Calculator Suite">
@@ -39,7 +39,7 @@
 <div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月24日</strong> — このページの価格はすべて、各社の公式料金ページで確認したものです。キャンペーン価格を通常価格として扱うことはありません。</span></div>
 </div>
 <h2>基本の式</h2>
-<p>月額は次の3項の合計です：<strong>（非キャッシュ入力 × 入力単価）＋（キャッシュ入力 × キャッシュ単価）＋（出力 × 出力単価）</strong>、単価は100万トークンあたり。月10万リクエスト・平均入力1,500トークン・出力500トークン・入力の40%がキャッシュなら、入力は月1億5,000万トークン（うち6,000万がキャッシュ）、出力は5,000万トークンになります。この条件でGPT-6.2 Solは月額$686、Claude Haiku 5.5は$34.60です — <a href="/ja/software/ai-api-cost-calculator/">計算機</a>で再現できます。</p>
+<p>月額は、次の3項の合計です。<strong>（非キャッシュ入力 × 入力単価）＋（キャッシュ入力 × キャッシュ単価）＋（出力 × 出力単価）</strong>、単価は100万トークンあたり。月10万リクエスト・平均入力1,500トークン・出力500トークン・入力の40%がキャッシュなら、入力は月1億5,000万トークン（うち6,000万がキャッシュ）、出力は5,000万トークンになります。この条件でGPT-6.2 Solは月額$686、Claude Haiku 5.5は$34.60です — <a href="/ja/software/ai-api-cost-calculator/">計算機</a>で再現できます。</p>
 <h2>出力は入力の5倍</h2>
 <p>今回確認したすべてのモデルで、出力単価は入力単価のちょうど5倍でした。つまり請求を左右するのは入力より出力の長さです。回答を短く保つ設計（要約の長さ制限、構造化出力）は、そのまま請求の削減になります。</p>
 <h2>キャッシュ読み取りは激安 — 書き込みは別料金</h2>
@@ -47,7 +47,7 @@
 <h2>バッチは半額 — ただし公開している会社だけ</h2>
 <p>AnthropicとGoogleはBatch APIを定価の50%と公式に明記しています。OpenAIの公式料金ページにはバッチ単価の掲載が確認できなかったため、本サイトの計算機ではOpenAIのモデルはBatchモードで「—」となり、判定から外れます。割引率を推測で埋めることはしません。</p>
 <h2>値上げは「告知済み」のものがある</h2>
-<p>Googleは料金ページ自体に将来の単価を印刷しています：Gemini 4 Carbon／Argonは2026年12月1日に2倍になりました（入力$2.00 → $4.00、本サイトの表はすでに新単価です）、Gemini 3.8 Flashは2027年1月1日に2倍になります。現在の単価だけで年間予算を組むと、途中で静かに2倍になります。<a href="/ja/software/ai-api/">比較ハブ</a>に変更後単価での月額も併記しています。</p>
+<p>Googleは料金ページ自体に将来の単価を印刷しています。Gemini 4 Carbon／Argonは2026年12月1日に2倍になりました（入力$2.00 → $4.00、本サイトの表はすでに新単価です）、Gemini 3.8 Flashは2027年1月1日に2倍になります。現在の単価だけで年間予算を組むと、途中で静かに2倍になります。<a href="/ja/software/ai-api/">比較ハブ</a>に変更後単価での月額も併記しています。</p>
 <h2>表示単価に含まれていない費用</h2>
 <p>長コンテキストの追加料金（プロンプト量で単価が跳ぶティア）、Geminiのキャッシュ保管料（100万トークンあたり$0.50/時間）、検索グラウンディング（月5,000件まで無料、以降1,000件$14）、地域処理の上乗せ（OpenAI +10%、Anthropic米国限定1.1倍）。どれも「使えば発生する」費用で、単価表の比較とは分けて見積もるべきものです。</p>
 <h2>次にやること</h2>
@@ -115,7 +115,7 @@
 <p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
 <p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=copy20261208" defer></script>
-<script src="/assets/events.js?v=copy20261208" defer></script>
+<script src="/assets/nav.js?v=polish20261208" defer></script>
+<script src="/assets/events.js?v=polish20261208" defer></script>
 </body>
 </html>

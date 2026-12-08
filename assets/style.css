@@ -300,7 +300,7 @@ table.batch td input:focus-visible{outline:2px solid var(--accent);outline-offse
 }
 
 /* Design pass: subtle transitions, tile lift, guide TOC, no-break spans */
-a,.btn,.tile,.preset,.preset-row button,.quick-chip,.mode-toggle button,.row-del,.nav-item .drop{transition:all .15s ease}
+/* transitions: see audit pass at end of file */
 .tile:hover{box-shadow:0 4px 16px rgba(20,40,25,.08);transform:translateY(-1px)}
 .glossary.toc ul{list-style:none;margin:8px 0 2px;padding:2px 0 2px 14px;border-left:3px solid var(--accent)}
 .glossary.toc li{line-height:1.9;margin:0}
@@ -416,4 +416,54 @@ html[lang="ja"] .hero-home .lede{line-height:1.8}
   .hero-visual{box-shadow:none}
   .hero-visual img{height:170px;animation:none}
   .hero-copy{animation:none}
+}
+
+/* Audit pass 2026-12-08: tap targets, input zoom, JA typesetting,
+   tabular figures, empty-verdict box, skip link. */
+:root{--warn:#8a5f08}
+::selection{background:#bfe3cf}
+body{caret-color:var(--accent-dark)}
+img{max-width:100%}
+p,li{text-wrap:pretty}
+h3{text-wrap:balance}
+html[lang="ja"]{line-break:strict}
+html[lang="ja"] h1,html[lang="ja"] h2,html[lang="ja"] h3,html[lang="ja"] .lede,html[lang="ja"] .btn{word-break:auto-phrase}
+html[lang="ja"] table.fees th,html[lang="ja"] table.batch th,html[lang="ja"] .result-hero .label,html[lang="ja"] .hist-item .when,html[lang="ja"] .tile .t-kicker{text-transform:none;letter-spacing:.02em}
+table.fees td.num,table.fees th.num,table.batch td.num,.kv .v,.r-row>span:last-child,.result-hero .big,.bar-row .amt,.tile .t-profit b{font-variant-numeric:tabular-nums}
+.receipt h2{margin:0 0 3px;font-size:16.5px}
+.cmp-verdict:empty{display:none}
+.result-hero .big{font-size:clamp(34px,9vw,44px);overflow-wrap:anywhere}
+.kv .k{min-width:0}
+.kv .v{overflow-wrap:anywhere}
+/* 44px touch targets (visual size kept close to before) */
+.preset,.preset-row button,.quick-chip,.mode-toggle button{min-height:44px;padding-top:10px;padding-bottom:10px}
+.btn.small{min-height:44px;padding-top:11px;padding-bottom:11px}
+.row-del{width:44px;height:44px}
+.nav-item .drop a{padding-top:11px;padding-bottom:11px}
+.foot-links a{padding:11px 0}
+.crumbs a{padding:11px 0}
+.faq summary{min-height:44px;padding-top:10px}
+details.advanced summary{min-height:44px;padding-top:10px}
+.glossary.toc li a{display:inline-block;padding:8px 0}
+.badge-band a{padding:11px 0}
+@media (min-width:761px){
+  .site-header .in{padding-top:4px;padding-bottom:4px}
+  .brand{min-height:44px}
+  .site-nav a{display:inline-flex;align-items:center;min-height:44px}
+  .nav-item .drop a{display:block;min-height:0}
+}
+/* 16px inputs everywhere: iOS Safari zooms below that */
+table.batch td input{font-size:16px;min-height:44px}
+.cmp-sticky .input-wrap input{font-size:16px}
+.cmp-sticky-label{font-size:12.5px}
+.cmp-sticky .csf>span{font-size:12px}
+.cd-spine{font-size:12px}
+/* specific transitions, not a blanket all-property one */
+a,.btn,.tile,.preset,.preset-row button,.quick-chip,.mode-toggle button,.row-del{transition:border-color .15s ease,background-color .15s ease,color .15s ease,box-shadow .15s ease,transform .15s ease}
+@media (hover:none){.tile:hover{transform:none;box-shadow:none}}
+.skip-link{position:absolute;left:12px;top:-60px;z-index:80;background:var(--accent-dark);color:#fff;font-weight:700;padding:12px 18px;border-radius:0 0 10px 10px;text-decoration:none}
+.skip-link:focus{top:0;color:#fff}
+@media (prefers-reduced-motion:reduce){
+  a,.btn,.tile,.preset,.preset-row button,.quick-chip,.mode-toggle button,.row-del,.cmp-sticky{transition:none}
+  .tile:hover{transform:none}
 }

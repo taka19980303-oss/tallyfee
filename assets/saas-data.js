@@ -111,7 +111,7 @@ window.SAAS_DATA = {
    ],
    "annualNote": "Mailchimp publishes no public annual rate card for these plans; monthly billing is the comparable figure.",
    "annualNote_ja": "Mailchimpはこれらのプランの年額料金表を公開していません。比較の基準は月額課金です。",
-   "counting": "Counts every contact in your audience — including unsubscribed and non-subscribed contacts — until you archive them. Your bill is based on the PEAK contact total in the billing period.",
+   "counting": "Counts every contact in your audience — including unsubscribed and non-subscribed contacts — until you archive them. Your bill is based on the peak contact total in the billing period.",
    "counting_ja": "オーディエンス内のすべての連絡先を数えます — 配信停止済み・未購読の連絡先も、アーカイブするまでは含まれます。請求は、請求期間中の連絡先数のピーク（最大値）が基準です。",
    "overage": "Pass your plan limit and Mailchimp auto-charges for add-on contact blocks (for example $22 per 1,000-contact block on Essentials at the 10,000 tier). Sending is never interrupted.",
    "overage_ja": "プランの上限を超えると、追加の連絡先ブロックが自動で課金されます（例：10,000件の区分ではEssentialsで1,000件ブロックあたり$22）。配信が止まることはありません。",
@@ -210,7 +210,7 @@ window.SAAS_DATA = {
      ]
     }
    ],
-   "counting": "Brevo is the outlier: it bills on monthly SEND VOLUME, not list size. Every tier shown includes storage for up to 500,000 contacts.",
+   "counting": "Brevo is the outlier: it bills on monthly send volume, not list size. Every tier shown includes storage for up to 500,000 contacts.",
    "counting_ja": "Brevoは例外で、リストの大きさではなく月間の送信数で課金します。表示されている全プランに、最大500,000件の連絡先保存が含まれます。",
    "overage": "No per-email overage rate is published. Extra volume is bought as prepaid email credit packs (5,000–1,000,000 emails).",
    "overage_ja": "1通あたりの超過料金は公開されていません。追加の送信量はプリペイドのメールクレジットパック（5,000〜1,000,000通）で購入します。",
@@ -355,7 +355,7 @@ window.SAAS_DATA = {
    ],
    "annualNote": "Annual billing is 17% off the monthly prices (confirmed on the pricing page at 1,000 and 55,000 subscribers).",
    "annualNote_ja": "年額課金は月額の17%引きです（料金ページで購読者1,000件と55,000件の時点で確認）。",
-   "counting": "Counts unique ACTIVE subscribers only — unsubscribes stop counting. Sends are unlimited on every plan.",
+   "counting": "Counts unique active subscribers only — unsubscribes stop counting. Sends are unlimited on every plan.",
    "counting_ja": "有効な購読者だけを重複なく数えます。配信停止した人は対象になりません。全プランで送信は無制限です。",
    "overage": "No overage fee. Cross a tier and Kit auto-upgrades you to the next tier. Downgrades are manual: you have to email support after cleaning your list.",
    "overage_ja": "超過料金はありません。区分を超えると自動的に次の区分へアップグレードされます。ダウングレードは手動で、リストを整理したあとサポートへメールが必要です。",
@@ -808,7 +808,7 @@ window.SAAS_DATA = {
      ]
     }
    ],
-   "counting": "Counts ACTIVE subscribers only — but cumulatively within a billing cycle: an address that was active at any point in the cycle counts, even if you delete it later.",
+   "counting": "Counts active subscribers only — but cumulatively within a billing cycle: an address that was active at any point in the cycle counts, even if you delete it later.",
    "counting_ja": "有効な購読者のみを数えます — ただし請求期間内の累計です。期間中に一度でも有効だったアドレスは、あとで削除してもカウントされます。",
    "overage": "No per-contact fee. Cross your tier and MailerLite auto-upgrades you to the next tier and charges the card (with an in-account warning first).",
    "overage_ja": "連絡先ごとの料金はありません。区分を超えると次の区分へ自動的にアップグレードされ、カードに請求されます（まずアカウント内に警告が出ます）。",
@@ -991,8 +991,8 @@ window.SAAS_DATA = {
     "limit": "Up to 2 users, unlimited contacts",
     "limit_ja": "ユーザー2人まで、連絡先無制限"
    },
-   "counting": "Two seat types: the prices here are Sales Seats. Cheaper Core Seats ($50/mo on Professional, $75 on Enterprise) exist for users who do not need the full sales tools — so your real bill depends on the seat MIX, not just headcount.",
-   "counting_ja": "席には2種類あります：ここでの価格はSales Seatsです。営業機能一式が不要なユーザー向けに、安いCore Seats（Professionalで月$50、Enterpriseで月$75）があり、実際の請求は人数ではなく席の組み合わせで決まります。",
+   "counting": "Two seat types: the prices here are Sales Seats. Cheaper Core Seats ($50/mo on Professional, $75 on Enterprise) exist for users who do not need the full sales tools — so your real bill depends on the seat mix, not just headcount.",
+   "counting_ja": "席には2種類あります。ここでの価格はSales Seatsです。営業機能一式が不要なユーザー向けに、安いCore Seats（Professionalで月$50、Enterpriseで月$75）があり、実際の請求は人数ではなく席の組み合わせで決まります。",
    "overage": "Professional and Enterprise carry a mandatory one-time onboarding fee ($1,500 / $3,500), included in the year-1 totals in the calculator.",
    "overage_ja": "ProfessionalとEnterpriseには必須の初期導入費用（$1,500 / $3,500）が一度だけかかります。計算機の初年度合計には含まれています。",
    "quirks": [
@@ -1096,7 +1096,7 @@ window.SAAS_DATA = {
    "counting": "Per user. No free plan on the current pricing page — 21-day trial only.",
    "counting_ja": "ユーザー単位の課金。現在の料金ページに無料プランはなく、21日間のトライアルのみです。",
    "overage": "Metered add-ons sit on top: Freddy AI Agent sessions ($49 per 100 sessions after a one-time 500 free) and Branded Documents ($19/user/mo).",
-   "overage_ja": "従量制のアドオンが上乗せされます：Freddy AI Agentのセッション（初回500回無料のあと100セッションあたり$49）とBranded Documents（ユーザーあたり月$19）。",
+   "overage_ja": "従量制のアドオンが上乗せされます。Freddy AI Agentのセッション（初回500回無料のあと100セッションあたり$49）とBranded Documents（ユーザーあたり月$19）。",
    "quirks": [
     "Monthly prices are from Freshworks’ official pricing-plan document dated Jun 13, 2025; annual prices were read on the live pricing page on the check date."
    ],

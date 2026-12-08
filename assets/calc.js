@@ -48,7 +48,7 @@
 
   function setResult(prefix, r, cur) {
     cur = cur || "$";
-    var fmt = function (v) { return (v < 0 ? "-" + cur : cur) + Math.abs(v).toFixed(2); };
+    var fmt = function (v) { if (Math.abs(v) < 0.005) v = 0; return (v < 0 ? "-" + cur : cur) + Math.abs(v).toFixed(2); };
     var nfmt = function (v) { return "-" + cur + Math.abs(v).toFixed(2); };
     var hero = $(prefix + "-hero");
     $(prefix + "-profit").textContent = fmt(r.profit);
