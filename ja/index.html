@@ -14,10 +14,10 @@
 <link rel="alternate" type="application/rss+xml" title="tallyfee 料率変更フィード" href="/feed.xml">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=full20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=sig20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <script>document.documentElement.classList.add('js')</script><link rel="preload" as="image" href="/assets/img-home.svg" fetchpriority="high">
-<link rel="stylesheet" href="/assets/style.css?v=full20261208">
+<link rel="stylesheet" href="/assets/style.css?v=sig20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="tallyfee — マーケットプレイス手数料・KDP印税・ソフトウェア料金・AI API料金の計算機">
@@ -42,7 +42,7 @@
 <main class="wrap" id="main">
 
 <div class="hero hero-home">
-<div class="hero-visual"><img src="/assets/img-home.svg" srcset="/assets/img-home-640.svg 640w, /assets/img-home.svg 1200w" sizes="(max-width:760px) 100vw, 1044px" width="1200" height="461" alt="発送待ちの荷物とノートPC・電卓・コイン — マーケットプレイス手数料のイメージ" loading="eager" fetchpriority="high" decoding="async">
+<div class="hero-visual"><img src="/assets/img-home.svg" srcset="/assets/img-home-640.svg 640w, /assets/img-home.svg 1200w" sizes="(max-width:760px) 100vw, 1044px" width="1200" height="461" alt="深緑の机の上で長く伸びる明細レシートと、コイン・電卓・荷物" loading="eager" fetchpriority="high" decoding="async">
 <div class="hero-copy"><p class="hero-kicker">手数料・料金の計算機</p>
 <h1>手数料も料金も、<br><span class="hero-accent">公式</span>で確認済み。</h1></div></div>
 <div class="hero-grid hero-under"><div>
@@ -102,23 +102,24 @@
 <p class="hint">比較の前提（8社共通）：eBayは税金なし・プロモーションなし・米国の販売者／Etsyは米国の販売者、Offsite Ads経由の売上なし／Amazonは販売手数料のみ、Everything Elseカテゴリ（15%）— 他のカテゴリはAmazonのページで。PoshmarkとVintedは、送料請求分を販売者の売上に含めません（買い手負担）。ただし送料の実費は差し引きます。各手数料の内訳は各プラットフォームの個別ページにあります。</p>
 <p class="privacy-note">入力した内容が外部に送信されることはありません。計算はすべてこのページ上で行われます。</p></div>
 <div class="cmp-verdict" id="cmp-verdict" aria-live="polite"></div>
-<div class="card"><h2>まとめて計算するバッチ計算機＋CSV</h2>
+<div class="card batch-split"><div><h2>まとめて計算するバッチ計算機＋CSV</h2>
 <p class="sub" style="margin-top:0">在庫の価格設定を1件ずつ行うと時間がかかります。<a href="/ja/batch-fee-calculator/"><strong>バッチ計算機</strong></a>なら、1つのプラットフォームで商品リスト全体を同じ計算エンジンで処理し、手数料と利益を合計して、在庫管理シート用にCSVでダウンロードできます。</p>
-<a class="btn" href="/ja/batch-fee-calculator/">バッチ計算機を開く</a></div>
-<h2>なぜ確認日まで明記するのか</h2>
+<a class="btn" href="/ja/batch-fee-calculator/">バッチ計算機を開く</a></div><figure class="fig fig-crop"><img src="/assets/img-batch.svg" width="1200" height="500" alt="ラベル付きの荷物が並ぶ棚と、クリップボードの在庫チェックリスト" loading="lazy" decoding="async"></figure></div>
+<figure class="fig fig-crop"><img src="/assets/img-verified.svg" width="1200" height="500" alt="料金表の上に置かれた虫眼鏡と、緑のデートスタンプ・電卓" loading="lazy" decoding="async"></figure>
+<div class="sec-band"><h2>なぜ確認日まで明記するのか</h2>
 <div class="grid">
 <div class="tile"><div class="t-name">1 · 料率は変わる — ページは古くなる</div><div class="t-rate">eBayの標準料率は2025年2月に13.6%へ動きましたが、<a href="/ja/fee-changes/">検索で上位に表示されるページには、いまだに13.25%のまま</a>で、$7,500の段階自体を省いているものも多くあります。Etsyは<a href="/ja/fee-changes/">2026年6月に規制手数料を改定</a>し、多くの解説ページが見落としています。このサイトの計算機はすべて公式手数料ページで確認し、確認日を付けています。</div></div>
 <div class="tile"><div class="t-name">2 · 手数料ごとに異なる計算対象</div><div class="t-rate">手数料ごとに、計算の対象になる金額が違います。eBayは価格と送料と税金の合計、Etsyの取引手数料は税金を除いた額、決済手数料は税金を含めた額です。Whatnotは、コミッションが送料を除き、決済手数料が送料を含みます。各計算機では、公式の定義どおりの金額を対象に手数料を計算し、項目ごとにセント単位で丸めるので、内訳の合計が総額と一致します。</div></div>
 <div class="tile"><div class="t-name">3 · 料率変更の履歴を残す</div><div class="t-rate">料率が変われば、改めて確認する理由が生まれます。<a href="/ja/fee-changes/">日付入りの料率変更履歴</a> — 何が、いつ変わり、1件あたりいくら違うか — が、販売者にとって後から確認できる記録になります。</div></div>
-</div>
-<h2>出版向け計算機 — Amazon KDP</h2>
+</div></div>
+<div class="sec-split"><figure class="fig"><img src="/assets/img-kdp.svg" width="1200" height="500" alt="無地の表紙のペーパーバックと開いた本、電卓とコイン" loading="lazy" decoding="async"></figure><div><h2>出版向け計算機 — Amazon KDP</h2>
 <p class="sub">出版向けの計算機は、専用セクションにまとめています。本が売れたとき、KDPの取り分と著者に残る金額はいくらか。すべての計算式をKDP公式ヘルプで確認 — 2026年11月23日確認。</p>
 <div class="grid">
 <a class="tile" href="/ja/kdp-cover-calculator/"><div class="t-name">KDP表紙サイズ計算機</div><div class="t-rate">トリムサイズ・ページ数・用紙から、背幅と表紙全体の寸法を計算できます。</div></a>
 <a class="tile" href="/ja/kdp-print-cost-calculator/"><div class="t-name">KDP印刷コスト計算機</div><div class="t-rate">インク・トリム区分・ページ数・マーケットプレイス別のペーパーバック／ハードカバー印刷コスト。</div></a>
 <a class="tile" href="/ja/kdp-royalty-calculator/"><div class="t-name">KDPロイヤルティ計算機</div><div class="t-rate">1冊あたりの印税 — 60%／50%の区分、$9.99の境目、配信コスト。</div></a>
 <a class="tile" href="/ja/kdp/"><div class="t-name">KDP計算機まとめ</div><div class="t-rate">KDPハブ — 多くの計算機が今も反映していない2つのルール変更を含む。</div></a>
-</div>
+</div></div></div>
 <h2>ソフトウェア料金 — 実際に支払う総額</h2>
 <p class="sub">小規模事業者にとって、ソフトウェア料金も無視できない支出です。連絡先課金のメール配信ツールと席課金のCRMを、各社の公式料金ページで確認した価格からまとめて計算しています — 2026年11月23日確認。</p>
 <div class="grid">
@@ -194,9 +195,9 @@
 <p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
 <p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/engines.js?v=full20261208"></script>
-<script src="/assets/calc.js?v=full20261208"></script>
-<script src="/assets/nav.js?v=full20261208" defer></script>
-<script src="/assets/events.js?v=full20261208" defer></script>
+<script src="/assets/engines.js?v=sig20261208"></script>
+<script src="/assets/calc.js?v=sig20261208"></script>
+<script src="/assets/nav.js?v=sig20261208" defer></script>
+<script src="/assets/events.js?v=sig20261208" defer></script>
 </body>
 </html>

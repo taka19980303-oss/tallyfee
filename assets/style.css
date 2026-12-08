@@ -498,3 +498,48 @@ a,.btn,.tile,.preset,.preset-row button,.quick-chip,.mode-toggle button,.row-del
 .hero-kicker{text-shadow:0 1px 10px rgba(4,26,15,.55)}
 .hero-copy h1{text-shadow:0 2px 18px rgba(4,26,15,.45)}
 html{overflow-x:clip}
+
+/* Signature pass 2026-12-08: EN reading rhythm, lower-section imagery,
+   dark verified band, split sections. Structure/SEO unchanged. */
+html[lang="en"] main p,html[lang="en"] main li{line-height:1.72}
+html[lang="en"] .lede{line-height:1.66}
+html[lang="en"] .tile .t-rate{line-height:1.62}
+html[lang="en"] .sub{line-height:1.68}
+.hero-visual img{object-position:58% 46%}
+@media (max-width:760px){.hero-visual img{object-position:72% 50%}}
+.fig{margin:28px 0 4px}
+.fig img{display:block;width:100%;height:auto;border-radius:14px}
+.fig-crop img{height:clamp(200px,30vw,320px);object-fit:cover}
+.sec-band{background:var(--panel);color:var(--panel-ink);border-radius:18px;
+  padding:clamp(26px,4vw,42px);margin:54px 0 6px}
+.sec-band h2{margin:0 0 18px;color:#fff;border:0;padding:0}
+.sec-band .tile{background:#1c3327;border-color:#2c4636;color:var(--panel-ink)}
+.sec-band .tile .t-name{color:#fff}
+.sec-band .tile .t-rate{color:var(--panel-muted)}
+.sec-band .tile a{color:#7ee2a8}
+.sec-band .grid{margin-bottom:0}
+.sec-split{display:grid;grid-template-columns:.92fr 1.08fr;gap:30px;align-items:center;margin-top:54px}
+.sec-split .fig{margin:0;height:100%}
+.sec-split .fig img{height:100%;min-height:300px;object-fit:cover}
+.sec-split h2{margin:0 0 10px}
+.sec-split .grid{grid-template-columns:1fr 1fr;margin-bottom:0}
+@media (max-width:840px){
+  .sec-split{grid-template-columns:1fr;gap:18px}
+  .sec-split .fig img{min-height:0;height:clamp(190px,52vw,280px)}
+}
+@media (max-width:520px){.sec-split .grid{grid-template-columns:1fr}}
+.batch-split{display:grid;grid-template-columns:1.05fr .95fr;gap:26px;align-items:center}
+.batch-split .fig{margin:0}
+.batch-split .fig img{height:100%;min-height:230px;object-fit:cover}
+@media (max-width:760px){
+  .batch-split{grid-template-columns:1fr;gap:16px}
+  .batch-split .fig img{min-height:0;height:190px}
+}
+@supports (animation-timeline:view()){
+  .fig,.sec-band{animation:tile-rise linear both;animation-timeline:view();animation-range:entry 0% entry 36%}
+}
+@media (prefers-reduced-motion:reduce){.fig,.sec-band{animation:none}}
+@media print{.sec-band{background:#fff;color:var(--ink);border:1px solid #bbb}
+  .sec-band h2,.sec-band .tile .t-name{color:var(--ink)}
+  .sec-band .tile{background:#fff;border-color:#bbb;color:var(--ink)}
+  .sec-band .tile .t-rate{color:var(--muted)}}

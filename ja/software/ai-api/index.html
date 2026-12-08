@@ -12,9 +12,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/ai-api/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/ai-api/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=full20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=sig20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=full20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=sig20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="AI API料金比較 — Claude・OpenAI・Geminiのトークン単価と月額 | Fee Calculator Suite">
@@ -44,7 +44,7 @@
 <p class="lede">OpenAI・Claude・GeminiのAPIはすべてトークン単位の課金ですが、単価表の構成は3社で異なります。ここでは<strong>入力・キャッシュ入力・出力の単価、バッチ割引、告知済みの値上げ</strong>を各社の公式料金ページで確認し、並べて比較します。比較の前提は月10万リクエスト・平均入力1,500トークン・平均出力500トークン・入力の40%がキャッシュです。</p>
 <div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月24日</strong> — このページの価格はすべて、各社の公式料金ページで確認したものです。キャンペーン価格を通常価格として扱うことはありません。</span></div>
 </div>
-<figure style="margin:20px 0 8px;max-width:900px"><img src="/assets/img-ai-api.svg" width="1200" height="576" alt="回路とトークンがAI APIコスト計算機へ流れるイラスト" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:6px"></figure>
+<figure class="fig fig-crop"><img src="/assets/img-ai-api.svg" width="1200" height="576" alt="回路とトークンがAI APIコスト計算機へ流れるイラスト" loading="lazy" decoding="async"></figure>
 <h2>提供会社別</h2>
 <div class="grid">
 <a class="tile" href="/ja/software/openai-api-pricing/"><div class="t-name">OpenAI APIの料金</div><div class="t-rate">比較条件（月10万リクエスト）で最安の現行モデルはGPT-6.2 Sol、月額$686.00。すべてのモデルの単価表はこちら。</div></a>
@@ -55,6 +55,7 @@
 <p class="sub">100万トークンあたり（米ドル）。月額は比較条件での計算です。旧モデルは各社のページにあります。</p>
 <table class="fees"><tr><th>モデル</th><th class="num">入力</th><th class="num">キャッシュ入力</th><th class="num">出力</th><th class="num">バッチ（入力/出力）</th><th class="num">月額</th></tr><tr><td>Claude Haiku 5.5<br><span class="hint">Anthropic</span></td><td class="num">$0.10</td><td class="num">$0.01</td><td class="num">$0.50</td><td class="num">$0.05 / $0.25</td><td class="num">$34.60</td></tr><tr><td>Claude Haiku 5.5（プロンプト10万トークン超）<br><span class="hint">Anthropic</span></td><td class="num">$0.50</td><td class="num">$0.05</td><td class="num">$2.50</td><td class="num">$0.25 / $1.25</td><td class="num">$173.00</td></tr><tr><td>Gemini 3.8 Flash<br><span class="hint">Google Gemini</span></td><td class="num">$0.75</td><td class="num">$0.075</td><td class="num">$3.75</td><td class="num">$0.375 / $1.875</td><td class="num">$259.50</td></tr><tr><td>GPT-6.2 Sol<br><span class="hint">OpenAI</span></td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td class="num">—</td><td class="num">$686.00</td></tr><tr><td>Claude Sonnet 5.5<br><span class="hint">Anthropic</span></td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td class="num">$1.00 / $5.00</td><td class="num">$686.00</td></tr><tr><td>Claude Opus 5.5<br><span class="hint">Anthropic</span></td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$2.00 / $10.00</td><td class="num">$1,372.00</td></tr><tr><td>Gemini 4 Carbon<br><span class="hint">Google Gemini</span></td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$2.00 / $10.00</td><td class="num">$1,372.00</td></tr><tr><td>Gemini 4 Argon<br><span class="hint">Google Gemini</span></td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$2.00 / $10.00</td><td class="num">$1,372.00</td></tr><tr><td>GPT-6.2 Astra<br><span class="hint">OpenAI</span></td><td class="num">$8.00</td><td class="num">$0.40</td><td class="num">$40.00</td><td class="num">—</td><td class="num">$2,744.00</td></tr></table>
 <p class="hint">無料枠（順位の対象外）：Google Gemini — 対象モデル（Gemini 3.8 Flashなど）はレート制限の範囲内で入力・出力とも無料。最上位モデルのGemini 4は無料枠の対象外です。コンテンツがGoogleの製品改善に使われる場合があります。無料枠は順位付けには含めていません。</p>
+<figure class="fig fig-crop"><img src="/assets/img-verified.svg" width="1200" height="500" alt="料金表の上に置かれた虫眼鏡と、緑のデートスタンプ・電卓" loading="lazy" decoding="async"></figure>
 <h2>告知済みの値上げ予定</h2>
 <p>この値上げは、すでに公式料金ページに掲載されている内容です。未確認の情報ではありません。計算機では現在の料金で計算し、変更予定を注記しています。適用日以降も使い続ける場合は、右端の列の金額で予算を見積もってください。</p>
 <table class="fees"><tr><th>モデル</th><th>適用日</th><th class="num">入力 / 100万トークン</th><th class="num">出力 / 100万トークン</th><th class="num">比較条件での月額</th></tr><tr><td>Gemini 3.8 Flash</td><td>2027-01-01</td><td class="num">$0.75 → $1.50</td><td class="num">$3.75 → $7.50</td><td class="num">$259.50 → $519.00</td></tr></table>
@@ -127,7 +128,7 @@
 <p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
 <p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=full20261208" defer></script>
-<script src="/assets/events.js?v=full20261208" defer></script>
+<script src="/assets/nav.js?v=sig20261208" defer></script>
+<script src="/assets/events.js?v=sig20261208" defer></script>
 </body>
 </html>
