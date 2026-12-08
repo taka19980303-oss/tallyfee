@@ -467,3 +467,34 @@ a,.btn,.tile,.preset,.preset-row button,.quick-chip,.mode-toggle button,.row-del
   a,.btn,.tile,.preset,.preset-row button,.quick-chip,.mode-toggle button,.row-del,.cmp-sticky{transition:none}
   .tile:hover{transform:none}
 }
+
+/* Full-score pass 2026-12-08: brand gap bug, orphan tile rows,
+   section rhythm (receipt perforation), spine contrast. */
+/* .brand is inline-flex with gap:9px, which also split "tally|fee" */
+.brand{gap:0}
+.brand-mark{margin-right:9px}
+/* Entrance: 5 tiles in a 4-col grid left Guides orphaned. 3+2 rows. */
+@media (min-width:1024px){
+  .entrance{grid-template-columns:repeat(6,1fr)}
+  .entrance .tile{grid-column:span 2}
+  .entrance .tile:nth-child(4),.entrance .tile:nth-child(5){grid-column:span 3}
+}
+@media (min-width:641px) and (max-width:1023px){
+  .entrance{grid-template-columns:1fr 1fr}
+  .entrance .tile:nth-child(5){grid-column:span 2}
+}
+/* Any plain 3-tile grid fills its row instead of leaving a 4th void */
+@media (min-width:1024px){
+  .grid:has(> .tile:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+}
+/* Section rhythm: dashed receipt-perforation rule above top-level h2 */
+.wrap>h2{margin-top:46px;padding-top:28px;border-top:1px dashed #c3d2c7}
+.wrap>h2:first-child{margin-top:38px;padding-top:0;border-top:0}
+/* KDP spine label was 3.30:1 — darken to AA for small text */
+.cd-spine{background:#8a5f08;color:#fff}
+/* Badge-band links: keep the 44px target without stretching line box */
+.badge-band a{display:inline-block}
+.tile .t-rate{line-height:1.6}
+.hero-kicker{text-shadow:0 1px 10px rgba(4,26,15,.55)}
+.hero-copy h1{text-shadow:0 2px 18px rgba(4,26,15,.45)}
+html{overflow-x:clip}
