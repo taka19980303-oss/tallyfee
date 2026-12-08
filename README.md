@@ -54,12 +54,13 @@
 | `/assets/batch.js` / `/assets/nav.js` | 一括計算／タッチ用ドロップダウン |
 | `/assets/events.js` | 計測の受け口：外部リンクのクリックと計算完了をメモリ内キュー（`window.__tallyfeeEvents`）に記録するだけの第一者レイヤ。送信なし・クッキーなし。Cloudflare Web Analytics のビーコンはファイル冒頭の定数 `CLOUDFLARE_WEB_ANALYTICS_TOKEN` にトークンを貼ったときだけ読み込まれる（現在は空＝無効） |
 | `/assets/style.css` | 共通スタイル（白基調。結果パネルのみ濃色） |
+| `/assets/logo.svg` `/assets/icon.svg` `/favicon.svg` | tallyfeeロゴ（明細＋％、深緑#0a5c33×白。Canvaデザイン DAHdG6A8yic / DAHdG2hY71o をベクター化。ヘッダーはインラインSVG＋テキスト、favicon.ico/apple-touch-icon.png等のバイナリはsnapshot push不可のため要Web UIアップロード） |
 
 各計算機ページの共通仕様：初期値プリセットで開いた瞬間に結果表示／判定ラベル＋根拠1文／構成比バー／検証日バッジ＋公式出典リンク／詳細設定は折りたたみ／結果コピー機能／損益分岐価格／入力の永続化（URLパラメータ優先、次に localStorage `tf-calc:<path>`。共有リンクで再現可能）／「入力はブラウザ外に出ない」明記。フッターには手数料の免責に加えて税金注記（結果は税引前である旨）を併記。
 
 ## キャッシュとアセットトークン（重要）
 
-Cloudflare は style.css 等を max-age 14400（4時間）でキャッシュするため、**全アセットURLに `?v=<トークン>` を付けている**。現在のトークンは **`hero20261208`**。CSS/JS を1文字でも変えたら、トークンを新しい値に全ページ＋gen.py テンプレートで一括置換すること（漏れると古いJS/CSSが訪問者のキャッシュに残る。過去に実際に踏んだ事故パターン）。
+Cloudflare は style.css 等を max-age 14400（4時間）でキャッシュするため、**全アセットURLに `?v=<トークン>` を付けている**。現在のトークンは **`logo20261208`**（2026-12-08 ロゴ刷新時）。CSS/JS を1文字でも変えたら、トークンを新しい値に全ページ＋gen.py テンプレートで一括置換すること（漏れると古いJS/CSSが訪問者のキャッシュに残る。過去に実際に踏んだ事故パターン）。
 
 ```bash
 grep -rho '?v=[a-zA-Z0-9]*' . | sort | uniq -c   # 1種類だけになっていること
