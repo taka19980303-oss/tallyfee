@@ -438,7 +438,7 @@
       tbody.innerHTML = rows.map(function (x) {
         var margin = x.r.revenue > 0 ? (x.r.profit / x.r.revenue * 100) : 0;
         return '<tr' + (x.r.profit === best ? ' class="best"' : '') + '><td><a href="' + cmpHref(x.d) + '"><strong>' + x.d.name + '</strong></a>' +
-          (x.r.profit === best ? (JA ? ' · 純利益トップ' : ' · best net') : '') + '<br><span style="color:var(--muted);font-size:13px">' + cmpFeeLabel(x.d) + '</span></td>' +
+          (x.r.profit === best ? (JA ? ' · 純利益が最も多い' : ' · best net') : '') + '<br><span style="color:var(--muted);font-size:13px">' + cmpFeeLabel(x.d) + '</span></td>' +
           '<td class="num">' + E.money(x.r.fees) + '</td><td class="num">' + E.money(x.r.profit) + '</td>' +
           '<td class="num">' + E.pct(margin) + '</td><td class="num">' + (x.be === null ? "—" : E.money(x.be)) + '</td></tr>';
       }).join("");
@@ -482,8 +482,8 @@
     }
     if (price === null) {
       $("rev-price").textContent = "—";
-      $("rev-sub").textContent = JA ? "$10,000,000までのどの価格でもこの目標に届きません — 目標が、手数料構造で残せる上限以上です。" : "No price up to $10,000,000 reaches this target on eBay — the target is at or above what the fee structure leaves.";
-      $("rev-check").textContent = JA ? "検証：テストした全価格で目標に到達できませんでした。" : "Verification: target not reachable at any tested price.";
+      $("rev-sub").textContent = JA ? "$10,000,000までのどの価格でもこの目標に届きません — 目標が、手数料を差し引いて残せる上限を超えています。" : "No price up to $10,000,000 reaches this target on eBay — the target is at or above what the fee structure leaves.";
+      $("rev-check").textContent = JA ? "確認結果：検討したすべての価格で目標に到達できませんでした。" : "Verification: target not reachable at any tested price.";
       return;
     }
     var r = E.ebayCalc(price, ship, 0, cost, sc, 0, false, 0);
@@ -492,18 +492,18 @@
     if (revMode === "amt") {
       var diff = E.r2(r.profit - target);
       $("rev-check").textContent = JA
-        ? "検証：この価格を通常のeBay計算機に通すと、純利益は " + E.money(r.profit) + " で、目標 " + E.money(target) + " に対し " + (diff === 0 ? "完全一致" : (diff > 0 ? "+" : "−") + "$" + Math.abs(diff).toFixed(2) + "（各手数料のセント単位の丸めによる差）") + "。"
+        ? "確認結果：この価格を通常のeBay手数料計算機で計算すると、純利益は " + E.money(r.profit) + " で、目標 " + E.money(target) + " に対し " + (diff === 0 ? "目標と一致" : (diff > 0 ? "+" : "−") + "$" + Math.abs(diff).toFixed(2) + "（各手数料のセント単位の丸めによる差）") + "。"
         : "Verification: this price was run back through the normal eBay calculator — profit comes out at " + E.money(r.profit) +
           " against a " + E.money(target) + " target (" + (diff === 0 ? "exact match" : (diff > 0 ? "+" : "−") + "$" + Math.abs(diff).toFixed(2) + " from cent-rounding of individual fees") + ").";
     } else {
       var margin = r.revenue > 0 ? r.profit / r.revenue * 100 : 0;
       $("rev-check").textContent = JA
-        ? "検証：この価格を通常のeBay計算機に通すと、利益率は " + E.pct(margin) + " で、目標は " + E.pct(target) + "（小さな差は各手数料のセント単位の丸めによるもの）。"
+        ? "確認結果：この価格を通常のeBay手数料計算機で計算すると、利益率は " + E.pct(margin) + " で、目標は " + E.pct(target) + "（小さな差は各手数料のセント単位の丸めによるもの）。"
         : "Verification: this price was run back through the normal eBay calculator — margin comes out at " + E.pct(margin) +
           " against a " + E.pct(target) + " target (any small gap is cent-rounding of individual fees).";
     }
     summaries.rev = JA
-      ? "eBay（米国）逆算: " + (revMode === "amt" ? E.money(target) + " の純利益" : E.pct(target) + " の利益率") + " を得るには（送料請求 " + E.money(ship) + "、仕入 " + E.money(cost) + "、送料実費 " + E.money(sc) + "）→ 出品価格 " + E.money(price) + "。料率は2026年11月18日に確認。"
+      ? "eBay（米国）で逆算した結果：" + (revMode === "amt" ? E.money(target) + " の純利益" : E.pct(target) + " の利益率") + " を得るには（送料請求 " + E.money(ship) + "、仕入 " + E.money(cost) + "、送料実費 " + E.money(sc) + "）→ 出品価格 " + E.money(price) + "。料率は2026年11月18日に確認。"
       : "eBay (US) reverse pricing: to net " + (revMode === "amt" ? E.money(target) : E.pct(target) + " margin") +
         " with shipping charged " + E.money(ship) + ", item cost " + E.money(cost) + ", shipping cost " + E.money(sc) +
         " → list at " + E.money(price) + ". Rates verified November 18, 2026.";
@@ -521,7 +521,7 @@
     set("vs-eb-costs", E.money(eb.costs)); set("vs-et-costs", E.money(et.costs));
     set("vs-eb-profit", E.money(eb.profit)); set("vs-et-profit", E.money(et.profit));
     var diff = E.r2(et.profit - eb.profit);
-    set("vs-diff", diff === 0 ? "$0.00" : (diff > 0 ? E.money(diff) + (JA ? " Etsyの方が多い" : " more on Etsy") : E.money(-diff) + (JA ? " eBayの方が多い" : " more on eBay")));
+    set("vs-diff", diff === 0 ? "$0.00" : (diff > 0 ? E.money(diff) + (JA ? " Etsyのほうが手元に残る" : " more on Etsy") : E.money(-diff) + (JA ? " eBayのほうが手元に残る" : " more on eBay")));
   }
 
   /* ================= Init ================= */

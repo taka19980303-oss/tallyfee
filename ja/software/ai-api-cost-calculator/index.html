@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/ai-api-cost-calculator/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/ai-api-cost-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=logo20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=logo20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="AI APIコスト計算機 — リクエスト数とトークン数から月額を計算 | Fee Calculator Suite">
@@ -36,8 +36,8 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">ホーム</a><span class="sep">›</span><a href="/ja/software/">ソフトウェア料金</a><span class="sep">›</span><a href="/ja/software/ai-api/">AI API</a><span class="sep">›</span><span aria-current="page">AI APIコスト計算機</span></nav>
 
 <div class="hero"><h1>AI APIコスト計算機</h1>
-<p class="lede">月間リクエスト数と平均トークン数を入れると、OpenAI・Claude・Geminiの<strong>全モデルの月額</strong>が安い順に出ます。入力の一部がキャッシュから返る割合も指定できます。料金は2026年11月24日に各社の公式料金ページで確認したものです。</p>
-<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月24日</strong> — このページの価格はすべてベンダーの公式料金ページで読み取ったものです。プロモーション価格を定価として使うことはありません。</span></div>
+<p class="lede">月間リクエスト数と平均トークン数を入れると、OpenAI・Claude・Geminiの<strong>すべてのモデルの月額</strong>が安い順に出ます。入力の一部がキャッシュから返る割合も指定できます。料金は2026年11月24日に各社の公式料金ページで確認したものです。</p>
+<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月24日</strong> — このページの価格はすべて、各社の公式料金ページで確認したものです。キャンペーン価格を通常価格として扱うことはありません。</span></div>
 </div>
 <div class="card">
 <div class="cmp-inputs cmp-2">
@@ -54,24 +54,24 @@
 <div class="cmp-verdict" id="ai-verdict" aria-live="polite"></div>
 <p class="hint" id="ai-batchnote" style="display:none">バッチ料金を公式ページで公開していないプロバイダーのモデルは「—」表示で、判定からは除外しています。</p>
 <div id="ai-scheduled"></div>
-<p class="hint" id="ai-freenote">無料枠（ランキング外）：Google Gemini — 対象モデル（Gemini 3.8 Flashなど）はレート制限の範囲内で入力・出力とも無料。フラッグシップのGemini 4は無料枠の対象外です。コンテンツがGoogleの製品改善に使われる場合があります。</p>
+<p class="hint" id="ai-freenote">無料枠（順位の対象外）：Google Gemini — 対象モデル（Gemini 3.8 Flashなど）はレート制限の範囲内で入力・出力とも無料。最上位モデルのGemini 4は無料枠の対象外です。コンテンツがGoogleの製品改善に使われる場合があります。</p>
 <div id="ai-scale"></div>
 <details class="advanced"><summary>旧世代モデル</summary><table class="fees"><tr><th>モデル</th><th class="num">入力 /100万</th><th class="num">キャッシュ /100万</th><th class="num">出力 /100万</th><th class="num">1,000リクエストあたり</th><th class="num">月額</th><th class="num">年額</th></tr><tbody id="ai-results-legacy"></tbody></table></details>
 <p class="hint">金額はすべて米ドル、現在の定価で計算しています。告知済みの値上げは、対象モデルに注記が出ます。</p>
-<p class="privacy-note">入力した数字はブラウザの外に出ません — 計算はすべてこのページ上で行われます。</p>
+<p class="privacy-note">入力した数字が外部に送信されることはありません。計算はすべてこのページ上で行われます。</p>
 <p><button class="btn ghost" type="button" onclick="window.print()">この比較を印刷・保存</button></p>
 </div>
 <h2>この計算機に入れていないもの</h2>
 <div class="glossary">
 <p><strong>長コンテキストの追加料金。</strong>プロンプトが一定量を超えると単価が上がるモデルがあります（Claude Haiku 5.5の100K超ティアは独立した行として掲載）。ティアの自動切り替えはしません。</p>
-<p><strong>キャッシュ書き込み料。</strong>計算機が価格づけるのはキャッシュの読み取りです。書き込みは別料金で、OpenAIとAnthropicが公式に単価を公開しています（各プロバイダーのページに掲載）。</p>
+<p><strong>キャッシュ書き込み料。</strong>計算機が価格づけるのはキャッシュの読み取りです。書き込みは別料金で、OpenAIとAnthropicが公式に単価を公開しています（各社のページに掲載）。</p>
 <p><strong>Geminiのキャッシュ保管料とグラウンディング料金。</strong>コンテキストキャッシュの保管は100万トークンあたり$0.50/時間、検索グラウンディングは月5,000リクエストまで無料・以降1,000件あたり$14です。</p>
 <p><strong>地域処理の上乗せ。</strong>OpenAIのリージョナルエンドポイントは+10%、Anthropicの米国限定推論は1.1倍 — どちらも任意の上乗せなので基本計算には入れていません。</p>
 </div>
 <h2>単価表で比べる</h2>
-<p>モデルごとの単価と注記は<a href="/ja/software/ai-api/">AI API料金比較ハブ</a>と各プロバイダーのページ（<a href="/ja/software/openai-api-pricing/">OpenAI</a>・<a href="/ja/software/claude-api-pricing/">Claude</a>・<a href="/ja/software/gemini-api-pricing/">Gemini</a>）にあります。仕組みの解説は<a href="/ja/software/guides/ai-api-pricing-explained/">AI API料金の仕組み</a>へ。</p>
-<script src="/assets/saas-data.js?v=logo20261208"></script>
-<script src="/assets/pricing.js?v=logo20261208"></script>
+<p>モデルごとの単価と注記は<a href="/ja/software/ai-api/">AI API料金比較ハブ</a>と各社のページ（<a href="/ja/software/openai-api-pricing/">OpenAI</a>・<a href="/ja/software/claude-api-pricing/">Claude</a>・<a href="/ja/software/gemini-api-pricing/">Gemini</a>）にあります。仕組みの解説は<a href="/ja/software/guides/ai-api-pricing-explained/">AI API料金の仕組み</a>へ。</p>
+<script src="/assets/saas-data.js?v=copy20261208"></script>
+<script src="/assets/pricing.js?v=copy20261208"></script>
 <script>
 (function(){
 var JA = document.documentElement.lang === 'ja';
@@ -190,7 +190,7 @@ render();
 
 </main>
 <footer class="site-footer"><div class="in">
-<h2>このスイートの全計算機</h2>
+<h2>計算機の一覧</h2>
 <nav class="foot-links">
 <a href="/ja/ebay-fee-calculator/">eBay手数料計算機</a>
 <a href="/ja/ebay-profit-calculator/">eBay利益計算機</a>
@@ -246,11 +246,11 @@ render();
 <a href="/ja/disclosure/">広告と収益について</a>
 <a href="/ja/privacy/">プライバシーポリシー</a>
 </nav>
-<p class="disclaimer"><strong>免責：</strong>結果は計画用の見積もりです。価格は変わり、ベンダーのプロモーションは反映していません。契約前に必ずベンダーの公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月24日に各ベンダーの公式料金ページで確認しました。</p>
-<p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
-<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
+<p class="disclaimer"><strong>免責事項：</strong>計算結果は、価格設定の参考としてご利用ください。価格は変更される場合があり、キャンペーン価格は反映していません。契約前に、必ず公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月24日に各社の公式料金ページで確認しました。</p>
+<p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
+<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=logo20261208" defer></script>
-<script src="/assets/events.js?v=logo20261208" defer></script>
+<script src="/assets/nav.js?v=copy20261208" defer></script>
+<script src="/assets/events.js?v=copy20261208" defer></script>
 </body>
 </html>

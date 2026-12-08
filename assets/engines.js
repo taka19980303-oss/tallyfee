@@ -28,7 +28,7 @@
       else if (margin >= 40) v = { label: "✓ 非常に健全な利益率（40%以上）", cls: "pos", reason: "手数料とコストを引いても売上の40%以上が利益に残る、余裕のある水準です。" };
       else if (margin >= 20) v = { label: "✓ 健全な利益率", cls: "pos", reason: "手数料とコストの後も十分な利益が残っています（最上位の40%帯には届きませんが、安定して黒字です）。" };
       else if (margin >= 10) v = { label: "◐ 薄い利益率", cls: "warn", reason: "黒字ではありますが、売上の大半を手数料とコストが占めています。少しのコスト増で利益が消えます。" };
-      else v = { label: "◐ 非常に薄い利益率", cls: "warn", reason: "かろうじて黒字です。売上のほぼ全てが手数料とコストに消えるため、追加コストがあれば赤字に転落します。" };
+      else v = { label: "◐ 非常に薄い利益率", cls: "warn", reason: "かろうじて黒字です。売上のほぼすべてが手数料とコストに消えるため、追加コストがあれば赤字に転落します。" };
     } else {
       if (revenue <= 0) v = { label: "Enter a price to see the verdict", cls: "warn", reason: "The verdict appears as soon as there is revenue to judge." };
       else if (profit < 0) v = { label: "✕ Losing money", cls: "neg", reason: "Fees and your costs exceed the revenue on this sale — raise the price or cut costs." };

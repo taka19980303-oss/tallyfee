@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/ai-api/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/ai-api/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=logo20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=logo20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="AI API料金比較 — Claude・OpenAI・Geminiのトークン単価と月額 | Fee Calculator Suite">
@@ -23,7 +23,7 @@
 <meta name="twitter:title" content="AI API料金比較 — Claude・OpenAI・Geminiのトークン単価と月額 | Fee Calculator Suite">
 <meta name="twitter:description" content="OpenAI・Claude・GeminiのAPI料金をトークン単価で比較：入力・キャッシュ・出力の単価、バッチ割引、告知済みの値上げまで、公式料金ページで確認済み。">
 <meta name="twitter:image" content="https://tallyfee.com/assets/og.png">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Claude APIとOpenAI API、どちらが安いですか？", "acceptedAnswer": {"@type": "Answer", "text": "基準ワークロード（月10万リクエスト、平均入力1,500トークン・出力500トークン、入力の40%がキャッシュ）では、Claudeの最安現行モデルClaude Haiku 5.5が月額$34.60、OpenAIの最安現行モデルGPT-6.2 Solが月額$686.00です。トークンの形で答えは変わるため、正確な数字は<a href=\"/software/ai-api-cost-calculator/\">AI APIコスト計算機</a>でどうぞ。"}}, {"@type": "Question", "name": "AI APIは月いくらかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "基準ワークロードでは、3社の最安現行モデルは月額$34.60から月額$686.00の範囲です。リクエスト数が10倍になれば月額もほぼ10倍になります — 各プロバイダーのページに月1万・10万・100万リクエストの具体例があります。"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Claude APIとOpenAI API、どちらが安いですか？", "acceptedAnswer": {"@type": "Answer", "text": "比較条件（月10万リクエスト、平均入力1,500トークン・出力500トークン、入力の40%がキャッシュ）では、Claudeの最安現行モデルClaude Haiku 5.5が月額$34.60、OpenAIの最安現行モデルGPT-6.2 Solが月額$686.00です。入力・出力の比率によって結果は変わるため、実際の利用量に合わせた金額は<a href=\"/software/ai-api-cost-calculator/\">AI APIコスト計算機</a>でどうぞ。"}}, {"@type": "Question", "name": "AI APIは月いくらかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "比較条件では、3社の最安現行モデルは月額$34.60から月額$686.00の範囲です。リクエスト数が10倍になれば月額もほぼ10倍になります — 各社のページに月1万・10万・100万リクエストの具体例があります。"}}]}</script>
 </head>
 <body>
 <header class="site-header"><div class="in">
@@ -36,33 +36,33 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">ホーム</a><span class="sep">›</span><a href="/ja/software/">ソフトウェア料金</a><span class="sep">›</span><span aria-current="page">AI API</span></nav>
 
 <div class="hero"><h1>AI APIの料金を、トークン単価で比較</h1>
-<p class="lede">OpenAI・Claude・GeminiのAPIはすべてトークン単位の課金ですが、単価表の作りは3社で違います。ここでは<strong>入力・キャッシュ入力・出力の単価、バッチ割引、告知済みの値上げ</strong>を、各社の公式料金ページで読み取って横並びにします。基準ワークロードは月10万リクエスト・平均入力1,500トークン・平均出力500トークン・入力の40%がキャッシュです。</p>
-<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月24日</strong> — このページの価格はすべてベンダーの公式料金ページで読み取ったものです。プロモーション価格を定価として使うことはありません。</span></div>
+<p class="lede">OpenAI・Claude・GeminiのAPIはすべてトークン単位の課金ですが、単価表の構成は3社で異なります。ここでは<strong>入力・キャッシュ入力・出力の単価、バッチ割引、告知済みの値上げ</strong>を各社の公式料金ページで確認し、並べて比較します。比較の前提は月10万リクエスト・平均入力1,500トークン・平均出力500トークン・入力の40%がキャッシュです。</p>
+<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月24日</strong> — このページの価格はすべて、各社の公式料金ページで確認したものです。キャンペーン価格を通常価格として扱うことはありません。</span></div>
 </div>
 <figure style="margin:20px 0 8px;max-width:900px"><img src="/assets/img-ai-api.svg" width="1200" height="576" alt="回路とトークンがAI APIコスト計算機へ流れるイラスト" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:6px"></figure>
-<h2>プロバイダー別</h2>
+<h2>提供会社別</h2>
 <div class="grid">
-<a class="tile" href="/ja/software/openai-api-pricing/"><div class="t-name">OpenAI APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはGPT-6.2 Sol、月額$686.00。全モデルの単価表はこちら。</div></a>
-<a class="tile" href="/ja/software/claude-api-pricing/"><div class="t-name">Claude APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはClaude Haiku 5.5、月額$34.60。全モデルの単価表はこちら。</div></a>
-<a class="tile" href="/ja/software/gemini-api-pricing/"><div class="t-name">Google Gemini APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはGemini 3.8 Flash、月額$259.50。全モデルの単価表はこちら。</div></a>
+<a class="tile" href="/ja/software/openai-api-pricing/"><div class="t-name">OpenAI APIの料金</div><div class="t-rate">比較条件（月10万リクエスト）で最安の現行モデルはGPT-6.2 Sol、月額$686.00。すべてのモデルの単価表はこちら。</div></a>
+<a class="tile" href="/ja/software/claude-api-pricing/"><div class="t-name">Claude APIの料金</div><div class="t-rate">比較条件（月10万リクエスト）で最安の現行モデルはClaude Haiku 5.5、月額$34.60。すべてのモデルの単価表はこちら。</div></a>
+<a class="tile" href="/ja/software/gemini-api-pricing/"><div class="t-name">Google Gemini APIの料金</div><div class="t-rate">比較条件（月10万リクエスト）で最安の現行モデルはGemini 3.8 Flash、月額$259.50。すべてのモデルの単価表はこちら。</div></a>
 </div>
 <h2>現行モデルの単価（安い順）</h2>
-<p class="sub">100万トークンあたり（米ドル）。月額は基準ワークロードでの計算です。旧世代モデルは各プロバイダーのページにあります。</p>
+<p class="sub">100万トークンあたり（米ドル）。月額は比較条件での計算です。旧モデルは各社のページにあります。</p>
 <table class="fees"><tr><th>モデル</th><th class="num">入力</th><th class="num">キャッシュ入力</th><th class="num">出力</th><th class="num">バッチ（入力/出力）</th><th class="num">月額</th></tr><tr><td>Claude Haiku 5.5<br><span class="hint">Anthropic</span></td><td class="num">$0.10</td><td class="num">$0.01</td><td class="num">$0.50</td><td class="num">$0.05 / $0.25</td><td class="num">$34.60</td></tr><tr><td>Claude Haiku 5.5 (>100K prompts)<br><span class="hint">Anthropic</span></td><td class="num">$0.50</td><td class="num">$0.05</td><td class="num">$2.50</td><td class="num">$0.25 / $1.25</td><td class="num">$173.00</td></tr><tr><td>Gemini 3.8 Flash<br><span class="hint">Google Gemini</span></td><td class="num">$0.75</td><td class="num">$0.075</td><td class="num">$3.75</td><td class="num">$0.375 / $1.875</td><td class="num">$259.50</td></tr><tr><td>GPT-6.2 Sol<br><span class="hint">OpenAI</span></td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td class="num">—</td><td class="num">$686.00</td></tr><tr><td>Claude Sonnet 5.5<br><span class="hint">Anthropic</span></td><td class="num">$2.00</td><td class="num">$0.10</td><td class="num">$10.00</td><td class="num">$1.00 / $5.00</td><td class="num">$686.00</td></tr><tr><td>Claude Opus 5.5<br><span class="hint">Anthropic</span></td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$2.00 / $10.00</td><td class="num">$1,372.00</td></tr><tr><td>Gemini 4 Carbon<br><span class="hint">Google Gemini</span></td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$2.00 / $10.00</td><td class="num">$1,372.00</td></tr><tr><td>Gemini 4 Argon<br><span class="hint">Google Gemini</span></td><td class="num">$4.00</td><td class="num">$0.20</td><td class="num">$20.00</td><td class="num">$2.00 / $10.00</td><td class="num">$1,372.00</td></tr><tr><td>GPT-6.2 Astra<br><span class="hint">OpenAI</span></td><td class="num">$8.00</td><td class="num">$0.40</td><td class="num">$40.00</td><td class="num">—</td><td class="num">$2,744.00</td></tr></table>
-<p class="hint">無料枠（ランキング外）：Google Gemini — 対象モデル（Gemini 3.8 Flashなど）はレート制限の範囲内で入力・出力とも無料。フラッグシップのGemini 4は無料枠の対象外です。コンテンツがGoogleの製品改善に使われる場合があります。無料枠は順位・判定には入れていません。</p>
-<h2>告知済み：予定されている値上げ</h2>
-<p>この値上げは、今日すでに公式料金ページに印刷されています — 噂ではありません。計算機は現在の料金で計算し、変更を注記します。適用日以降も使い続けるなら、右端の列で予算を組んでください。</p>
-<table class="fees"><tr><th>モデル</th><th>適用日</th><th class="num">入力 / 100万トークン</th><th class="num">出力 / 100万トークン</th><th class="num">基準ワークロードでの月額</th></tr><tr><td>Gemini 3.8 Flash</td><td>2027-01-01</td><td class="num">$0.75 → $1.50</td><td class="num">$3.75 → $7.50</td><td class="num">$259.50 → $519.00</td></tr></table>
+<p class="hint">無料枠（順位の対象外）：Google Gemini — 対象モデル（Gemini 3.8 Flashなど）はレート制限の範囲内で入力・出力とも無料。最上位モデルのGemini 4は無料枠の対象外です。コンテンツがGoogleの製品改善に使われる場合があります。無料枠は順位付けには含めていません。</p>
+<h2>告知済みの値上げ予定</h2>
+<p>この値上げは、すでに公式料金ページに掲載されている内容です。未確認の情報ではありません。計算機では現在の料金で計算し、変更予定を注記しています。適用日以降も使い続ける場合は、右端の列の金額で予算を見積もってください。</p>
+<table class="fees"><tr><th>モデル</th><th>適用日</th><th class="num">入力 / 100万トークン</th><th class="num">出力 / 100万トークン</th><th class="num">比較条件での月額</th></tr><tr><td>Gemini 3.8 Flash</td><td>2027-01-01</td><td class="num">$0.75 → $1.50</td><td class="num">$3.75 → $7.50</td><td class="num">$259.50 → $519.00</td></tr></table>
 <h2>自分の数字で計算する</h2>
-<p>リクエスト数とトークン数は事業ごとにまったく違います。あなたの数字で全モデルを並べ替える計算機はこちら：</p>
+<p>リクエスト数とトークン数は事業ごとにまったく違います。自分の数字ですべてのモデルを並べ替える計算機はこちら：</p>
 <p><a class="btn" href="/ja/software/ai-api-cost-calculator/">AI APIコスト計算機を開く</a> <a class="btn ghost" href="/ja/software/guides/ai-api-pricing-explained/">AI API料金の仕組みを読む</a></p>
 <h2>この表に入れていないもの</h2>
-<p>長コンテキストの追加料金、キャッシュ書き込み料、Geminiのキャッシュ保管料とグラウンディング料金、地域処理の上乗せは、モデルごとの単価表には混ぜていません。各プロバイダーのページと<a href="/ja/software/guides/ai-api-pricing-explained/">解説ガイド</a>に明記しています。</p>
-<h2>よくある質問</h2><div class="faq"><details><summary>Claude APIとOpenAI API、どちらが安いですか？</summary><p>基準ワークロード（月10万リクエスト、平均入力1,500トークン・出力500トークン、入力の40%がキャッシュ）では、Claudeの最安現行モデルClaude Haiku 5.5が月額$34.60、OpenAIの最安現行モデルGPT-6.2 Solが月額$686.00です。トークンの形で答えは変わるため、正確な数字は<a href="/ja/software/ai-api-cost-calculator/">AI APIコスト計算機</a>でどうぞ。</p></details><details><summary>AI APIは月いくらかかりますか？</summary><p>基準ワークロードでは、3社の最安現行モデルは月額$34.60から月額$686.00の範囲です。リクエスト数が10倍になれば月額もほぼ10倍になります — 各プロバイダーのページに月1万・10万・100万リクエストの具体例があります。</p></details></div>
+<p>長コンテキストの追加料金、キャッシュ書き込み料、Geminiのキャッシュ保管料とグラウンディング料金、地域処理の上乗せは、モデルごとの単価表には含めていません。各社のページと<a href="/ja/software/guides/ai-api-pricing-explained/">解説ガイド</a>に明記しています。</p>
+<h2>よくある質問</h2><div class="faq"><details><summary>Claude APIとOpenAI API、どちらが安いですか？</summary><p>比較条件（月10万リクエスト、平均入力1,500トークン・出力500トークン、入力の40%がキャッシュ）では、Claudeの最安現行モデルClaude Haiku 5.5が月額$34.60、OpenAIの最安現行モデルGPT-6.2 Solが月額$686.00です。入力・出力の比率によって結果は変わるため、実際の利用量に合わせた金額は<a href="/ja/software/ai-api-cost-calculator/">AI APIコスト計算機</a>でどうぞ。</p></details><details><summary>AI APIは月いくらかかりますか？</summary><p>比較条件では、3社の最安現行モデルは月額$34.60から月額$686.00の範囲です。リクエスト数が10倍になれば月額もほぼ10倍になります — 各社のページに月1万・10万・100万リクエストの具体例があります。</p></details></div>
 
 </main>
 <footer class="site-footer"><div class="in">
-<h2>このスイートの全計算機</h2>
+<h2>計算機の一覧</h2>
 <nav class="foot-links">
 <a href="/ja/ebay-fee-calculator/">eBay手数料計算機</a>
 <a href="/ja/ebay-profit-calculator/">eBay利益計算機</a>
@@ -118,11 +118,11 @@
 <a href="/ja/disclosure/">広告と収益について</a>
 <a href="/ja/privacy/">プライバシーポリシー</a>
 </nav>
-<p class="disclaimer"><strong>免責：</strong>結果は計画用の見積もりです。価格は変わり、ベンダーのプロモーションは反映していません。契約前に必ずベンダーの公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月24日に各ベンダーの公式料金ページで確認しました。</p>
-<p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
-<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
+<p class="disclaimer"><strong>免責事項：</strong>計算結果は、価格設定の参考としてご利用ください。価格は変更される場合があり、キャンペーン価格は反映していません。契約前に、必ず公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月24日に各社の公式料金ページで確認しました。</p>
+<p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
+<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=logo20261208" defer></script>
-<script src="/assets/events.js?v=logo20261208" defer></script>
+<script src="/assets/nav.js?v=copy20261208" defer></script>
+<script src="/assets/events.js?v=copy20261208" defer></script>
 </body>
 </html>

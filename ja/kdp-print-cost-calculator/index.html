@@ -11,9 +11,9 @@
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/kdp-print-cost-calculator/">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=logo20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=logo20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="KDP印刷コスト計算機 — ペーパーバック＆ハードカバー、全マーケットプレイス、2026年11月確認">
@@ -39,12 +39,12 @@
 
 
 <div class="hero"><h1>KDP印刷コスト計算機</h1>
-<p class="lede">KDPは各冊をオンデマンドで印刷し、印刷コストをあなたのロイヤルティから差し引きます。コストは<strong>固定費＋ページ単価</strong> — そして短い本については、ページ単価がまったくない定額制です。判型、インク、マーケットプレイス、ページ数を選んでください。</p>
+<p class="lede">KDPは各冊をオンデマンドで印刷し、印刷コストをロイヤルティから差し引きます。コストは<strong>固定費＋ページ単価</strong> — そして短い本については、ページ単価がまったくない定額制です。判型、インク、マーケットプレイス、ページ数を選んでください。</p>
 <div class="badge-band"><span class="pill">✓ 料率確認済み</span>
-<span><strong>2026年11月23日</strong> — 全ての数値をKDP公式の印刷コスト表で照合。出典：<a href="https://kdp.amazon.com/en_US/help/topic/G201834340" target="_blank" rel="noopener">Paperback Printing Cost</a> · <a href="https://kdp.amazon.com/en_US/help/topic/GHT976ZKSKUXBB6H" target="_blank" rel="noopener">Hardcover Printing Cost</a></span></div>
+<span><strong>2026年11月23日</strong> — すべての数値をKDP公式の印刷コスト表で照合。出典：<a href="https://kdp.amazon.com/en_US/help/topic/G201834340" target="_blank" rel="noopener">Paperback Printing Cost</a> · <a href="https://kdp.amazon.com/en_US/help/topic/GHT976ZKSKUXBB6H" target="_blank" rel="noopener">Hardcover Printing Cost</a></span></div>
 </div>
 <div class="calc-grid">
-<div class="card"><h2>あなたの本</h2>
+<div class="card"><h2>本の条件</h2>
 <div class="field"><label for="kp-format">判型</label>
 <div class="input-wrap"><select id="kp-format">
 <option value="paperback" selected>ペーパーバック</option>
@@ -65,7 +65,7 @@
 <div class="field"><label for="kp-pages">ページ数</label>
 <div class="input-wrap"><input id="kp-pages" type="number" inputmode="numeric" min="24" max="828" step="1" value="300"></div>
 <p class="hint">ペーパーバックは24〜828ページ（スタンダードカラーは72〜600）；ハードカバーは75〜550。トリム幅が6.12インチより広い、または高さが9インチより高い場合は大判トリムとして価格設定されます。</p></div>
-<p class="privacy-note">入力した内容はブラウザの外に出ません — 計算はすべてこのページ上で行われます。</p></div>
+<p class="privacy-note">入力した内容が外部に送信されることはありません。計算はすべてこのページ上で行われます。</p></div>
 <div class="result-panel" aria-live="polite">
 <div class="result-hero"><div class="label">1冊あたりの印刷コスト</div><div class="big mono" id="kp-cost">—</div><div id="kp-verdict"></div></div>
 <div class="kv"><span class="k">KDPの計算方法</span><span class="v mono" id="kp-mode">—</span></div>
@@ -78,9 +78,9 @@
 </div>
 <h2>KDPの印刷コストの仕組み</h2>
 <p class="rate-line">料率確認：<strong>2026年11月23日</strong>、KDP公式の印刷コストページ · 印刷コスト＝<strong>固定費＋（ページ数 × ページ単価）</strong> · 短い本は<strong>固定費のみ</strong>：モノクロインクのペーパーバックは110ページまで、グラウンドウッド紙は112ページまで、プレミアムカラーは40ページまで、モノクロインクのハードカバーは108ページまで。</p>
-<p><strong>定額帯は無料のページです。</strong>Amazon.comで売れるモノクロインクのペーパーバックは、24ページでも110ページでも印刷コストは$2.30 — 110ページまでの各ページに追加費用はかかりません。その帯を超えると固定費が下がり、ページ単価に切り替わります：300ページの本は$1.00 + 300 × $0.012＝<strong>$4.60</strong>。この例はKDP自身のもので、上の初期値もそれに設定してあるので検算できます。</p>
+<p><strong>定額帯は無料のページです。</strong>Amazon.comで売れるモノクロインクのペーパーバックは、24ページでも110ページでも印刷コストは$2.30 — 110ページまでの各ページに追加費用はかかりません。その帯を超えると固定費が下がり、ページ単価に切り替わります：300ページの本は$1.00 + 300 × $0.012＝<strong>$4.60</strong>。この例はKDP自身のもので、上の初期値もそれに設定してあるので照合できます。</p>
 <p><strong>インクが最大のレバーです。</strong>Amazon.comの通常トリムでは、1ページあたりモノクロインク$0.012、スタンダードカラー$0.0255、プレミアムカラー$0.065 — プレミアムカラーのページはモノクロの5倍以上のコストです。グラウンドウッド紙は白紙／クリーム紙よりページあたり約5%安くなります。トリムサイズも重要です：幅6.12インチ超、または高さ9インチ超のものは、すべての冊で大判トリム料率を払います。</p>
-<p><strong>対象範囲を正直に。</strong>ペーパーバックのコストは、KDPの表にある8つのマーケットプレイスすべて（米国、カナダ、英国、EUストア、ポーランド、スウェーデン、オーストラリア、日本）をモデル化しています。スタンダードカラーはAmazon.com.auでは提供されていないため、そこではモデル化していません。ハードカバーのコストは、Amazon.com、Amazon.co.uk、EUストア — ハードカバーの全表を確認したマーケットプレイス — をモデル化しています。KDPはAmazon.co.jpでハードカバーを販売していません。</p>
+<p><strong>対象範囲を正直に。</strong>ペーパーバックのコストは、KDPの表にある8つのマーケットプレイスすべて（米国、カナダ、英国、EUストア、ポーランド、スウェーデン、オーストラリア、日本）を計算に反映しています。スタンダードカラーはAmazon.com.auでは提供されていないため、そこではこの計算には含めていません。ハードカバーのコストは、Amazon.com、Amazon.co.uk、EUストア — ハードカバーの料金表全体を確認したマーケットプレイス — を計算に反映しています。KDPはAmazon.co.jpでハードカバーを販売していません。</p>
 <h2>よくある質問</h2><div class="faq">
 <details><summary>KDPで300ページのペーパーバックを印刷するといくらかかりますか？</summary><p>Amazon.comで、モノクロインク、通常トリムサイズの場合：固定費$1.00＋300 × 1ページあたり$0.012＝1冊あたり$4.60。同じ本をハードカバーにすると$9.25 — ページ単価は同じで、固定費が$4.65高くなります。</p></details>
 <details><summary>なぜ100ページの本が24ページの本と同じコストなのですか？</summary><p>24〜110ページのモノクロインクのペーパーバックは固定費のみ（Amazon.com、通常トリムで$2.30）です — その範囲内ではページ単価はかかりません。100ページの本を90ページに短くしても、1冊あたりの節約にはなりません。</p></details>
@@ -93,7 +93,7 @@
 
 </main>
 <footer class="site-footer"><div class="in">
-<h2>このスイートの全計算機</h2>
+<h2>計算機の一覧</h2>
 <nav class="foot-links">
 <a href="/ja/ebay-fee-calculator/">eBay手数料計算機</a>
 <a href="/ja/ebay-profit-calculator/">eBay利益計算機</a>
@@ -127,12 +127,12 @@
 <a href="/ja/disclosure/">広告と収益について</a>
 <a href="/ja/privacy/">プライバシーポリシー</a>
 </nav>
-<p class="disclaimer"><strong>免責：</strong>結果は計画用の見積もりであり、Amazon KDP公式ヘルプページの計算式と表（2026年11月23日に確認）に基づいて計算しています。あなたのタイトルに適用される正式な数値は、KDP公式の印刷コスト＆ロイヤルティ計算機とあなたの本棚（Bookshelf）で確認してください。Fee Calculator SuiteはAmazon.com, Inc.およびKindle Direct Publishingとは関係がありません。KDPとKindleはAmazon.com, Inc.またはその関連会社の商標であり、ここでは互換性を説明するためにのみ使用しています。</p>
-<p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
-<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
+<p class="disclaimer"><strong>免責事項：</strong>結果は計画用の見積もりであり、Amazon KDP公式ヘルプページの計算式と表（2026年11月23日に確認）に基づいて計算しています。その本に適用される正式な数値は、KDP公式の印刷コスト＆ロイヤルティ計算機と本棚（Bookshelf）で確認してください。Fee Calculator SuiteはAmazon.com, Inc.およびKindle Direct Publishingとは関係がありません。KDPとKindleはAmazon.com, Inc.またはその関連会社の商標であり、ここでは互換性を説明するためにのみ使用しています。</p>
+<p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
+<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/kdp.js?v=logo20261208"></script>
-<script src="/assets/nav.js?v=logo20261208" defer></script>
-<script src="/assets/events.js?v=logo20261208" defer></script>
+<script src="/assets/kdp.js?v=copy20261208"></script>
+<script src="/assets/nav.js?v=copy20261208" defer></script>
+<script src="/assets/events.js?v=copy20261208" defer></script>
 </body>
 </html>

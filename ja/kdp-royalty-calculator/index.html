@@ -11,9 +11,9 @@
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/kdp-royalty-calculator/">
 
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=logo20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=logo20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="KDPロイヤルティ計算機 — ペーパーバック、ハードカバー＆電子書籍のロイヤルティ、2026年11月確認">
@@ -39,7 +39,7 @@
 
 
 <div class="hero"><h1>KDPロイヤルティ計算機</h1>
-<p class="lede">1冊あたりに実際に残る額です。印刷本は<strong>（ロイヤルティ率 × 定価）− 印刷コスト</strong>を支払い、料率自体があなたの価格で決まります：Amazon.comで$9.99以上は<strong>60%</strong>、未満は<strong>50%</strong>。電子書籍は70%または35%です。判型を選んでください。</p>
+<p class="lede">1冊あたりに実際に残る額です。印刷本は<strong>（ロイヤルティ率 × 定価）− 印刷コスト</strong>を支払い、料率自体が販売価格で決まります：Amazon.comで$9.99以上は<strong>60%</strong>、未満は<strong>50%</strong>。電子書籍は70%または35%です。判型を選んでください。</p>
 <div class="badge-band"><span class="pill">✓ 料率確認済み</span>
 <span><strong>2026年11月23日</strong> — KDP公式のロイヤルティと価格設定のページで照合。出典：<a href="https://kdp.amazon.com/help?topicId=A1OYGQ0E1L4WBS" target="_blank" rel="noopener">Paperback Royalty</a> · <a href="https://kdp.amazon.com/help?topicId=A30F3VI2TH1FR8" target="_blank" rel="noopener">eBook Royalties</a> · <a href="https://kdp.amazon.com/help?topicId=G200634560" target="_blank" rel="noopener">eBook List Price Requirements</a></span></div>
 </div>
@@ -49,7 +49,7 @@
 <button type="button" data-mode="ebook" aria-pressed="false">Kindle電子書籍</button>
 </div>
 <div class="calc-grid">
-<div class="card"><h2>あなたの本</h2>
+<div class="card"><h2>本の条件</h2>
 <div class="field"><label for="kr-list">定価 <span>マーケットプレイスの通貨で</span></label>
 <div class="input-wrap"><input id="kr-list" type="number" inputmode="decimal" min="0" step="0.01" value="14.99"></div></div>
 <div id="kr-print-inputs">
@@ -93,7 +93,7 @@
 <div class="field"><label for="kr-vat">定価に含まれる消費税・VAT（税）<span>% — ストア連動で自動設定（日本10%・英国0%・EU目安7%）。変更もできます</span></label>
 <div class="input-wrap"><input id="kr-vat" type="number" inputmode="decimal" min="0" max="30" step="0.5" value="0"><span class="suffix">%</span></div></div>
 </div>
-<p class="privacy-note">入力した内容はブラウザの外に出ません — 計算はすべてこのページ上で行われます。</p></div>
+<p class="privacy-note">入力した内容が外部に送信されることはありません。計算はすべてこのページ上で行われます。</p></div>
 <div class="result-panel" aria-live="polite">
 <div class="result-hero"><div class="label" id="kr-hero-label">1冊あたりのロイヤルティ</div><div class="big mono" id="kr-amount">—</div><div id="kr-verdict"></div></div>
 <div id="kr-print-rows">
@@ -114,7 +114,7 @@
 <p class="tax-note"><strong>源泉徴収について：</strong>表示されるロイヤルティは、KDPが計算する税引前の額です。日本在住の方がKDPの税務情報（W-8BEN）を提出していない場合、Amazon.comでの売上には30%の米国源泉徴収がかかります。W-8BENで日米租税条約の適用を申請すると0%になります（3年ごとに更新が必要）。また、ロイヤルティは日本でも雑所得または事業所得として課税対象となり、確定申告が必要になる場合があります。詳しくはKDP公式の税務情報ページをご確認ください。</p>
 <h2>KDPロイヤルティの仕組み</h2>
 <p class="rate-line">料率確認：<strong>2026年11月23日</strong>、KDP公式ヘルプ · 印刷本：<strong>（料率 × 定価）− 印刷コスト</strong>、料率はマーケットプレイスのしきい値以上で<strong>60%</strong>、未満で<strong>50%</strong>、Expanded Distributionで<strong>40%</strong> · 電子書籍の70%帯（Amazon.com）：2026年7月7日以降<strong>$2.99〜$12.99</strong>。</p>
-<p><strong>$9.99の崖は実在します。</strong>KDPは2025年6月に印刷本のロイヤルティを変更しました：もはや一律60%ではありません。300ページのモノクロインクのペーパーバックを$9.99で価格設定すると、0.60 × $9.99 − $4.60＝<strong>$1.39</strong>を稼ぎます。1セント安い$9.98で価格設定すると、50%の料率が適用され：0.50 × $9.98 − $4.60＝<strong>$0.39</strong>。定価の1セントでロイヤルティが1ドル動きます。この計算機は、価格がしきい値を下回るたびに崖を警告します。</p>
+<p><strong>$9.99の境目では、ロイヤルティが大きく変わります。</strong>KDPは2025年6月に印刷本のロイヤルティを変更しました：もはや一律60%ではありません。300ページのモノクロインクのペーパーバックを$9.99で価格設定すると、0.60 × $9.99 − $4.60＝<strong>$1.39</strong>を稼ぎます。1セント安い$9.98で価格設定すると、50%の料率が適用され：0.50 × $9.98 − $4.60＝<strong>$0.39</strong>。定価の1セントでロイヤルティが1ドル動きます。この計算機は、価格がしきい値を下回るたびに境目の影響を警告します。</p>
 <p><strong>マーケットプレイス別のしきい値</strong>（60%が適用される定価の下限）：Amazon.com $9.99 · Amazon.co.uk £7.99 · EUストア €9.99 · Amazon.ca C$13.99 · Amazon.com.au A$13.99 · Amazon.co.jp ¥1,000 · Amazon.pl 40 PLN · Amazon.se 110 SEK。ハードカバーも同じ料率と計算式を使い、印刷コストはより高く、Expanded Distributionはありません。</p>
 <p><strong>電子書籍：2026年に帯が広がりました。</strong>70%オプションには、定価がストアの帯の中にあることが必要です — Amazon.comでは、2026年7月7日以降<strong>$2.99〜$12.99</strong>（上限は2007年からその日まで$9.99でした）。帯の中では、VAT差し引き後の価格の70%から、ファイルサイズ1MBあたりの配信コスト（Amazon.comで$0.15/MB、英国で£0.10、EUストアで€0.12、日本で¥1 — ただし日本では10 MB以上のファイルは配信コストなし）を差し引いた額を稼ぎます。帯の外、またはパブリックドメインのタイトルでは、配信コストなしの35%オプションが適用されます。70%の価格は、印刷版の価格より少なくとも20%低くなければなりません。</p>
 <h2>よくある質問</h2><div class="faq">
@@ -129,7 +129,7 @@
 
 </main>
 <footer class="site-footer"><div class="in">
-<h2>このスイートの全計算機</h2>
+<h2>計算機の一覧</h2>
 <nav class="foot-links">
 <a href="/ja/ebay-fee-calculator/">eBay手数料計算機</a>
 <a href="/ja/ebay-profit-calculator/">eBay利益計算機</a>
@@ -163,12 +163,12 @@
 <a href="/ja/disclosure/">広告と収益について</a>
 <a href="/ja/privacy/">プライバシーポリシー</a>
 </nav>
-<p class="disclaimer"><strong>免責：</strong>結果は計画用の見積もりであり、Amazon KDP公式ヘルプページの計算式と表（2026年11月23日に確認）に基づいて計算しています。あなたのタイトルに適用される正式な数値は、KDP公式の印刷コスト＆ロイヤルティ計算機とあなたの本棚（Bookshelf）で確認してください。Fee Calculator SuiteはAmazon.com, Inc.およびKindle Direct Publishingとは関係がありません。KDPとKindleはAmazon.com, Inc.またはその関連会社の商標であり、ここでは互換性を説明するためにのみ使用しています。</p>
-<p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
-<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
+<p class="disclaimer"><strong>免責事項：</strong>結果は計画用の見積もりであり、Amazon KDP公式ヘルプページの計算式と表（2026年11月23日に確認）に基づいて計算しています。その本に適用される正式な数値は、KDP公式の印刷コスト＆ロイヤルティ計算機と本棚（Bookshelf）で確認してください。Fee Calculator SuiteはAmazon.com, Inc.およびKindle Direct Publishingとは関係がありません。KDPとKindleはAmazon.com, Inc.またはその関連会社の商標であり、ここでは互換性を説明するためにのみ使用しています。</p>
+<p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
+<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/kdp.js?v=logo20261208"></script>
-<script src="/assets/nav.js?v=logo20261208" defer></script>
-<script src="/assets/events.js?v=logo20261208" defer></script>
+<script src="/assets/kdp.js?v=copy20261208"></script>
+<script src="/assets/nav.js?v=copy20261208" defer></script>
+<script src="/assets/events.js?v=copy20261208" defer></script>
 </body>
 </html>

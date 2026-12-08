@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/email-marketing-cost-calculator/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/email-marketing-cost-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=logo20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=logo20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="メール配信コスト計算機 — 6ツールの実コスト | Fee Calculator Suite">
@@ -36,8 +36,8 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">ホーム</a><span class="sep">›</span><a href="/ja/software/">ソフトウェア料金</a><span class="sep">›</span><a href="/ja/software/email-marketing/">メール配信</a><span class="sep">›</span><span aria-current="page">メール配信コスト計算機</span></nav>
 
 <div class="hero"><h1>メール配信コスト計算機</h1>
-<p class="lede">リストの規模と、実際に送る量を入れてください。6ツールそれぞれの<strong>条件に合う最安プラン</strong>を、月額・初年度・3年で計算します。価格は各ベンダーの公式料金ページで確認したものです。</p>
-<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月23日</strong> — このページの価格はすべてベンダーの公式料金ページで読み取ったものです。プロモーション価格を定価として使うことはありません。</span></div>
+<p class="lede">リストの規模と、実際に送る量を入れてください。6ツールそれぞれの<strong>条件を満たす最安プラン</strong>を、月額・初年度・3年で計算します。価格は各社の公式料金ページで確認したものです。</p>
+<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月23日</strong> — このページの価格はすべて、各社の公式料金ページで確認したものです。キャンペーン価格を通常価格として扱うことはありません。</span></div>
 </div>
 <div class="card">
 <div class="cmp-inputs cmp-2">
@@ -46,34 +46,34 @@
 </div>
 <div class="preset-row" role="group" aria-label="リスト規模のプリセット"><button type="button" data-preset="500,2000">始めたばかり · 連絡先500件</button><button type="button" data-preset="5000,20000">成長中 · 連絡先5,000件</button><button type="button" data-preset="25000,100000">定着 · 連絡先25,000件</button></div>
 <div class="mode-toggle" style="margin-top:16px"><button data-billing="monthly" aria-pressed="false">月額課金</button><button data-billing="annual" aria-pressed="true">年額課金</button></div>
-<p class="hint">ベンダーの多くが年額を割り引くため、既定は年額課金です。月額に切り替えると月ごとの価格が出ます — 公開しているベンダーのみ。年額のみのツールは、年額の数字を流用せず、その旨を表示します。</p>
+<p class="hint">ベンダーの多くが年額を割り引くため、初期表示は年額課金です。月額に切り替えると月ごとの価格が出ます — 公開しているベンダーのみ。年額のみのツールは、年額の数字をそのまま使わず、その旨を表示します。</p>
 <table class="fees"><tr><th>ツール</th><th class="num">月額</th><th class="num">初年度</th><th class="num">3年</th></tr><tbody id="results"></tbody></table>
 <div class="cmp-verdict" id="verdict" aria-live="polite"></div>
 <p class="hint">無料枠はこのランキングに入っていません：<a href="/ja/software/mailchimp-pricing/">Mailchimp</a> — 連絡先250件、月500通まで · <a href="/ja/software/brevo-pricing/">Brevo</a> — 1日300通、連絡先は最大100,000件まで保存 · <a href="/ja/software/kit-pricing/">Kit</a> — 購読者10,000件まで、送信無制限 · <a href="/ja/software/mailerlite-pricing/">MailerLite</a> — 有効な購読者250件まで、月2,500通。このランキングは有料プランのみの比較です — 無料枠には表示した上限があります。</p>
 <div id="vendor-cta"></div>
 <p class="hint" id="mismatch" aria-live="polite"></p>
-<details class="advanced"><summary>全プランをこの条件で見る</summary><div id="allplans"></div></details>
-<p class="hint">価格はすべて米ドル。3年の列は今日の価格を3年分くり返したもので、値上げは織り込んでいません。</p>
-<p class="privacy-note">入力した内容はブラウザの外に出ません — 計算はすべてこのページ上で行われます。</p>
+<details class="advanced"><summary>すべてのプランをこの条件で見る</summary><div id="allplans"></div></details>
+<p class="hint">価格はすべて米ドル。3年の列は今日の価格を3年分繰り返したもので、値上げは織り込んでいません。</p>
+<p class="privacy-note">入力した内容が外部に送信されることはありません。計算はすべてこのページ上で行われます。</p>
 <p><button class="btn ghost" type="button" onclick="window.print()">この比較を印刷・保存</button></p>
 </div>
-<h2>まず無料から始めるなら</h2>
-<p>この計算機が比べるのは<strong>有料プランのみ</strong>です — ただし6ツール中4つには、始める価値のある無料枠があります：<a href="/ja/software/mailchimp-pricing/">Mailchimp</a> — 連絡先250件、月500通まで · <a href="/ja/software/brevo-pricing/">Brevo</a> — 1日300通、連絡先は最大100,000件まで保存 · <a href="/ja/software/kit-pricing/">Kit</a> — 購読者10,000件まで、送信無制限 · <a href="/ja/software/mailerlite-pricing/">MailerLite</a> — 有効な購読者250件まで、月2,500通。ActiveCampaignとConstant Contactは無料トライアルのみです。</p>
-<h2>成長段階で比べる</h2>
-<p><a href="/ja/software/email-marketing/">メール配信ツールの比較</a>では、6ツールを連絡先1,000 / 5,000 / 25,000件で横並びにしています。直接対決：<a href="/ja/software/vs/mailchimp-vs-mailerlite/">Mailchimp vs MailerLite</a> · <a href="/ja/software/vs/mailchimp-vs-kit/">Mailchimp vs Kit</a> · <a href="/ja/software/vs/kit-vs-mailerlite/">Kit vs MailerLite</a>。初心者向けの選び方は<a href="/ja/software/best-email-marketing-for-small-business/">中小事業者のメール配信、数字で選ぶ</a>へ。</p>
-<h2>知っておきたい言葉</h2>
+<h2>無料プランから始める場合</h2>
+<p>この計算機が比べるのは<strong>有料プランのみ</strong>です — ただし6ツール中4つには、試す価値のある無料枠があります：<a href="/ja/software/mailchimp-pricing/">Mailchimp</a> — 連絡先250件、月500通まで · <a href="/ja/software/brevo-pricing/">Brevo</a> — 1日300通、連絡先は最大100,000件まで保存 · <a href="/ja/software/kit-pricing/">Kit</a> — 購読者10,000件まで、送信無制限 · <a href="/ja/software/mailerlite-pricing/">MailerLite</a> — 有効な購読者250件まで、月2,500通。ActiveCampaignとConstant Contactは無料トライアルのみです。</p>
+<h2>事業規模別に比べる</h2>
+<p><a href="/ja/software/email-marketing/">メール配信ツールの比較</a>では、6ツールを連絡先1,000 / 5,000 / 25,000件で並べて比べています。一対一の比較：<a href="/ja/software/vs/mailchimp-vs-mailerlite/">Mailchimp vs MailerLite</a> · <a href="/ja/software/vs/mailchimp-vs-kit/">Mailchimp vs Kit</a> · <a href="/ja/software/vs/kit-vs-mailerlite/">Kit vs MailerLite</a>。初めて選ぶ場合の考え方は<a href="/ja/software/best-email-marketing-for-small-business/">中小事業者のメール配信、数字で選ぶ</a>へ。</p>
+<h2>用語の説明</h2>
 <div class="glossary">
 <p><strong>連絡先。</strong>リスト上の課金対象の1人 — 数え方はツールごとに違います：Mailchimpはアーカイブするまで配信停止済みも請求対象、MailerLiteとKitは有効な購読者のみです。</p>
-<p><strong>条件に合う最安プラン。</strong>入れた数字を上限内に収める、いちばん安いプラン。上限を超えると次の段階の価格に跳ね上がります — この表は実際に落ちる段階の価格です。</p>
+<p><strong>条件を満たす最安プラン。</strong>入力した規模が上限内に収まる、最も安いプランです。上限を超えると次の区分の価格が適用されます。この表では、実際に該当する区分の価格を表示しています。</p>
 <p><strong>送信数。</strong>月に送るメールの数。Brevoはリストの大きさではなくこちらで課金するため、専用の入力欄があります。</p>
 </div>
-<h2>見出し価格が教えてくれないこと</h2>
+<h2>表示価格だけでは分からないこと</h2>
 <p><strong>連絡先の数え方が違う。</strong>Mailchimpはアーカイブするまで配信停止済みを数え、期間中のピークのリスト規模で請求します。ActiveCampaignは2025年11月3日以降に作られたアカウントで、バウンス・未確認を含む全連絡先を数えます。MailerLiteとKitは有効な購読者のみ。つまり「連絡先5,000件」はツールごとに請求対象の数字が違い、この計算機は各ツールが実際に置く段階の価格を計算しています。</p>
-<p><strong>段階の跳ね上がりこそが価格。</strong>ほとんどのツールは段階を超えた瞬間に自動アップグレードします — 連絡先ごとの超過料金ではなく、次の段階の価格そのものが価格です。Constant ContactとActiveCampaignは送信上限に対する従量の超過料金が上乗せされ、Mailchimpは連絡先ブロックを自動課金します。ここでのプラン価格は超過分を含まない定価です。</p>
-<p><strong>「公開されていない」も答えのひとつ。</strong>ActiveCampaignは月額課金の価格を公開しておらず、Mailchimpは年額料金表を公開していません — 課金トグルを切り替えると、その行は数字を作らず、そう表示します。</p>
+<p><strong>区分をまたいだときの値上がりが重要です。</strong>多くのツールでは、区分を超えると自動的に上位プランへ移行します。連絡先ごとの超過料金ではなく、次の区分の価格がそのまま適用されます。Constant ContactとActiveCampaignは送信上限に対する従量の超過料金が上乗せされ、Mailchimpは連絡先ブロックを自動課金します。ここでのプラン価格は超過分を含まない定価です。</p>
+<p><strong>「公開されていない」ことも、重要な情報です。</strong>ActiveCampaignは月額課金の価格を公開しておらず、Mailchimpは年額料金表を公開していません — 課金トグルを切り替えると、その行は推測で数字を出さず、その旨を表示します。</p>
 
-<script src="/assets/saas-data.js?v=logo20261208"></script>
-<script src="/assets/pricing.js?v=logo20261208"></script>
+<script src="/assets/saas-data.js?v=copy20261208"></script>
+<script src="/assets/pricing.js?v=copy20261208"></script>
 <script>
 (function(){
   var D = window.SAAS_DATA.email, E = window.PricingEngine;
@@ -149,7 +149,7 @@
         var usage = t.model === 'send_volume' ? s : c;
         var rows = E.allPlans(t, usage, 1, billing).map(function(p){
           if (!p.fits) return '<tr><td>'+p.plan+'</td><td colspan="3" class="hint">'+(p.reason === 'price' ? 'この請求期間の公開価格はありません。' : 'この規模ではプランの上限を超えています。')+'</td></tr>';
-          return '<tr><td>'+p.plan+(p.oneTime ? '<br><span class="hint">初期導入費用 '+E.fmt(p.oneTime)+'（一度のみ）を含む</span>' : '')+'</td><td class="num">'+E.fmt(p.monthly)+'</td><td class="num">'+E.fmt(p.annualTotal)+'</td><td class="num">'+E.fmt(p.threeYear)+'</td></tr>';
+          return '<tr><td>'+p.plan+(p.oneTime ? '<br><span class="hint">初期導入費用 '+E.fmt(p.oneTime)+'（初回のみ）を含む</span>' : '')+'</td><td class="num">'+E.fmt(p.monthly)+'</td><td class="num">'+E.fmt(p.annualTotal)+'</td><td class="num">'+E.fmt(p.threeYear)+'</td></tr>';
         }).join('');
         return '<h3>'+t.name+'</h3><table class="fees"><tr><th>プラン</th><th class="num">月額</th><th class="num">初年度</th><th class="num">3年</th></tr>'+rows+'</table>';
       }).join('');
@@ -166,7 +166,7 @@
 
 </main>
 <footer class="site-footer"><div class="in">
-<h2>このスイートの全計算機</h2>
+<h2>計算機の一覧</h2>
 <nav class="foot-links">
 <a href="/ja/ebay-fee-calculator/">eBay手数料計算機</a>
 <a href="/ja/ebay-profit-calculator/">eBay利益計算機</a>
@@ -222,11 +222,11 @@
 <a href="/ja/disclosure/">広告と収益について</a>
 <a href="/ja/privacy/">プライバシーポリシー</a>
 </nav>
-<p class="disclaimer"><strong>免責：</strong>結果は計画用の見積もりです。価格は変わり、ベンダーのプロモーションは反映していません。契約前に必ずベンダーの公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月23日に各ベンダーの公式料金ページで確認しました。</p>
-<p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
-<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
+<p class="disclaimer"><strong>免責事項：</strong>計算結果は、価格設定の参考としてご利用ください。価格は変更される場合があり、キャンペーン価格は反映していません。契約前に、必ず公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月23日に各社の公式料金ページで確認しました。</p>
+<p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
+<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=logo20261208" defer></script>
-<script src="/assets/events.js?v=logo20261208" defer></script>
+<script src="/assets/nav.js?v=copy20261208" defer></script>
+<script src="/assets/events.js?v=copy20261208" defer></script>
 </body>
 </html>

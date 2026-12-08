@@ -259,7 +259,7 @@
         '<div class="cd-row"><div class="cd-seg cd-back" style="width:' + bw + '%">' + (JA ? "裏表紙" : "Back") + '<br>' + tw.toFixed(2) + ' in</div>' +
         '<div class="cd-seg cd-spine" style="width:' + sw + '%">' + (JA ? "背表紙" : "Spine") + '<br>' + r.spine.toFixed(3) + ' in</div>' +
         '<div class="cd-seg cd-front" style="width:' + fw + '%">' + (JA ? "表表紙" : "Front") + '<br>' + tw.toFixed(2) + ' in</div></div>' +
-        '<div class="cd-cap">' + (JA ? "表紙ファイル全体: " : "Full cover file: ") + r.width.toFixed(3) + ' × ' + r.height.toFixed(3) + (JA ? ' インチ — 上下と外側の端に0.125インチの塗り足しを含みます。図は比率のみで、印刷原寸ではありません。</div>' : ' in — includes 0.125 in bleed on the top, bottom and outside edges. Diagram is proportional, not to print scale.</div>');
+        '<div class="cd-cap">' + (JA ? "表紙ファイル全体の寸法：" : "Full cover file: ") + r.width.toFixed(3) + ' × ' + r.height.toFixed(3) + (JA ? ' インチ — 上下と外側の端に0.125インチの塗り足しを含みます。図は比率を示したもので、印刷時の実寸ではありません。</div>' : ' in — includes 0.125 in bleed on the top, bottom and outside edges. Diagram is proportional, not to print scale.</div>');
     }
     summaries.kc = JA ? "KDPペーパーバック表紙 — 仕上がり " + tw + "×" + th + " インチ、" + r.evenPages + "ページ: 背表紙 " + r.spine.toFixed(3) + " インチ、表紙全体 " + r.width.toFixed(3) + " × " + r.height.toFixed(3) + " インチ（300 DPIで " + r.pxW + "×" + r.pxH + " px）。出典：tallyfee.com/ja/kdp-cover-calculator/" : "KDP paperback cover — trim " + tw + "×" + th + " in, " + r.evenPages + " pages: spine " + r.spine.toFixed(3) + " in, full cover " + r.width.toFixed(3) + " × " + r.height.toFixed(3) + " in (" + r.pxW + "×" + r.pxH + " px at 300 DPI). Via tallyfee.com/kdp-cover-calculator/";
   }
@@ -349,12 +349,12 @@
       var m = E.EBOOK[market];
       var r = E.ebookRoyalty(market, list, mb, vat);
       $("kr-amount").textContent = money(m.sym, r.inBand ? r.r70 : r.r35, m.dec);
-      $("kr-hero-label").textContent = JA ? (r.inBand ? "1冊あたりの印税 — 70%オプション" : "1冊あたりの印税 — 35%オプション（70%バンド外）") : (r.inBand ? "Royalty per sale — 70% option" : "Royalty per sale — 35% option (outside the 70% band)");
+      $("kr-hero-label").textContent = JA ? (r.inBand ? "1冊あたりの印税 — 70%オプション" : "1冊あたりの印税 — 35%オプション（70%が適用される価格帯外）") : (r.inBand ? "Royalty per sale — 70% option" : "Royalty per sale — 35% option (outside the 70% band)");
       verdict($("kr-verdict"), r.inBand ? "pos" : "warn",
-        JA ? (r.inBand ? "70%バンド内" : "70%バンド外") : (r.inBand ? "Inside the 70% band" : "Outside the 70% band"),
+        JA ? (r.inBand ? "70%が適用される価格帯内" : "70%が適用される価格帯外") : (r.inBand ? "Inside the 70% band" : "Outside the 70% band"),
         JA ? (r.inBand
-          ? "この価格は " + m.name + " の70%印税バンド（" + money(m.sym, r.band[0], m.dec) + "〜" + money(m.sym, r.band[1], m.dec) + "）に入っています。" + (r.select ? "注意：このストアでは70%オプションにKDP Selectへの登録も必要です。" : "")
-          : "この価格では " + m.name + " で70%オプションは適用されません（バンド：" + money(m.sym, r.band[0], m.dec) + "〜" + money(m.sym, r.band[1], m.dec) + "）— 代わりに35%の印税率になります。")
+          ? "この価格は " + m.name + " の70%が適用される価格帯（" + money(m.sym, r.band[0], m.dec) + "〜" + money(m.sym, r.band[1], m.dec) + "）に入っています。" + (r.select ? "注意：このストアでは70%オプションにKDP Selectへの登録も必要です。" : "")
+          : "この価格では " + m.name + " で70%オプションは適用されません（適用価格帯：" + money(m.sym, r.band[0], m.dec) + "〜" + money(m.sym, r.band[1], m.dec) + "）— 代わりに35%の印税率になります。")
         : (r.inBand
           ? "This price sits inside the 70% royalty band for " + m.name + " (" + money(m.sym, r.band[0], m.dec) + "–" + money(m.sym, r.band[1], m.dec) + ")." + (r.select ? " Note: in this store the 70% option also requires KDP Select enrollment." : "")
           : "At this price the 70% option does not apply on " + m.name + " (band: " + money(m.sym, r.band[0], m.dec) + "–" + money(m.sym, r.band[1], m.dec) + ") — sales earn the 35% rate instead."));
@@ -389,7 +389,7 @@
     var vCls = rr.royalty < 0 ? "neg" : "pos", vLabel = rr.royalty < 0 ? (JA ? "最低価格未満" : "Below the minimum price") : (JA ? Math.round(rr.rate * 100) + "% の印税率" : Math.round(rr.rate * 100) + "% royalty rate");
     var vReason = JA ? (rr.royalty < 0
       ? "この定価では印税が印刷コストを賄えません — KDPが設定するこの本の最低販売価格は " + money(m2.sym, rr.min.price, m2.dec) + " です。"
-      : (rr.atThreshold ? "価格の崖：定価を " + money(m2.sym, rr.atThreshold.price, m2.dec) + " に上げると60%の印税率に切り替わり、1冊あたり " + money(m2.sym, rr.atThreshold.royalty, m2.dec) + " になります。" : "適用料率：定価の " + Math.round(rr.rate * 100) + "% から印刷コストを差し引いた額（KDPの計算式）。"))
+      : (rr.atThreshold ? "価格の境目：定価を " + money(m2.sym, rr.atThreshold.price, m2.dec) + " に上げると60%の印税率に切り替わり、1冊あたり " + money(m2.sym, rr.atThreshold.royalty, m2.dec) + " になります。" : "適用料率：定価の " + Math.round(rr.rate * 100) + "% から印刷コストを差し引いた額（KDPの計算式）。"))
     : (rr.royalty < 0
       ? "At this list price the royalty does not cover the printing cost — KDP sets a minimum list price of " + money(m2.sym, rr.min.price, m2.dec) + " for this book."
       : (rr.atThreshold ? "The price cliff: raising the list price to " + money(m2.sym, rr.atThreshold.price, m2.dec) + " switches you to the 60% rate and pays " + money(m2.sym, rr.atThreshold.royalty, m2.dec) + " per sale." : "Rate applied: " + Math.round(rr.rate * 100) + "% of list price minus printing cost, per KDP's formula."));

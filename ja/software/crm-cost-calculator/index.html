@@ -10,9 +10,9 @@
 <link rel="alternate" hreflang="ja" href="https://tallyfee.com/ja/software/crm-cost-calculator/">
 <link rel="alternate" hreflang="x-default" href="https://tallyfee.com/software/crm-cost-calculator/">
 <link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" href="/favicon.svg?v=logo20261208" type="image/svg+xml">
+<link rel="icon" href="/favicon.svg?v=copy20261208" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=logo20261208">
+<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=copy20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="CRMコスト計算機 — 5つのCRMの席課金合計 | Fee Calculator Suite">
@@ -36,41 +36,41 @@
 <nav class="crumbs" aria-label="Breadcrumb"><a href="/ja/">ホーム</a><span class="sep">›</span><a href="/ja/software/">ソフトウェア料金</a><span class="sep">›</span><a href="/ja/software/crm/">CRM</a><span class="sep">›</span><span aria-current="page">CRMコスト計算機</span></nav>
 
 <div class="hero"><h1>CRMコスト計算機</h1>
-<p class="lede">チームの人数を入れてください。5つのCRMそれぞれの<strong>条件に合う最安プラン</strong>を、月額・初年度（必須の導入費用込み）・3年で計算します。価格は各ベンダーの公式料金ページで確認したものです。</p>
-<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月23日</strong> — このページの価格はすべてベンダーの公式料金ページで読み取ったものです。プロモーション価格を定価として使うことはありません。</span></div>
+<p class="lede">チームの人数を入れてください。5つのCRMそれぞれの<strong>条件を満たす最安プラン</strong>を、月額・初年度（必須の導入費用込み）・3年で計算します。価格は各社の公式料金ページで確認したものです。</p>
+<div class="badge-band"><span class="pill">✓ 価格確認済み</span><span><strong>2026年11月23日</strong> — このページの価格はすべて、各社の公式料金ページで確認したものです。キャンペーン価格を通常価格として扱うことはありません。</span></div>
 </div>
 <div class="card">
 <div class="field" style="max-width:280px"><label for="in-seats">チームの人数（席）</label><div class="input-wrap"><input id="in-seats" type="number" min="1" step="1" value="5"></div></div>
 <div class="preset-row" role="group" aria-label="チーム規模のプリセット"><button type="button" data-seats="1">個人 · 1席</button><button type="button" data-seats="5">小さなチーム · 5席</button><button type="button" data-seats="10">10席</button><button type="button" data-seats="25">25席</button></div>
 <div class="mode-toggle"><button data-billing="monthly" aria-pressed="false">月額課金</button><button data-billing="annual" aria-pressed="true">年額課金</button></div>
-<p class="hint">どのベンダーも席あたり年額を割り引くため、既定は年額課金です。月額に切り替えると月ごとの価格が出ます — 公開しているベンダーのみ。年額のみのプランは、年額の数字を流用せず、その旨を表示します。</p>
+<p class="hint">どのベンダーも席あたり年額を割り引くため、初期表示は年額課金です。月額に切り替えると月ごとの価格が出ます — 公開しているベンダーのみ。年額のみのプランは、年額の数字をそのまま使わず、その旨を表示します。</p>
 <table class="fees"><tr><th>CRM</th><th class="num">月額</th><th class="num">初年度</th><th class="num">3年</th></tr><tbody id="results"></tbody></table>
 <div class="cmp-verdict" id="verdict" aria-live="polite"></div>
-<p class="hint">無料枠はこのランキングに入っていません：<a href="/ja/software/hubspot-pricing/">HubSpot Sales Hub</a> — ユーザー2人まで、連絡先無制限 · <a href="/ja/software/zoho-pricing/">Zoho CRM</a> — ユーザー3人まで永久無料。このランキングは有料プランのみの比較です — 無料枠には表示した上限があります。</p>
+<p class="hint">無料枠はこのランキングに入っていません：<a href="/ja/software/hubspot-pricing/">HubSpot Sales Hub</a> — ユーザー2人まで、連絡先無制限 · <a href="/ja/software/zoho-pricing/">Zoho CRM</a> — ユーザー3人まで無料。このランキングは有料プランのみの比較です — 無料枠には表示した上限があります。</p>
 <div id="vendor-cta"></div>
-<details class="advanced"><summary>全プランをこの人数で見る</summary><div id="allplans"></div></details>
-<p class="hint">価格はすべて米ドル。3年の列は今日の価格を3年分くり返したもので、値上げは織り込んでいません。</p>
-<p class="privacy-note">入力した内容はブラウザの外に出ません — 計算はすべてこのページ上で行われます。</p>
+<details class="advanced"><summary>すべてのプランをこの人数で見る</summary><div id="allplans"></div></details>
+<p class="hint">価格はすべて米ドル。3年の列は今日の価格を3年分繰り返したもので、値上げは織り込んでいません。</p>
+<p class="privacy-note">入力した内容が外部に送信されることはありません。計算はすべてこのページ上で行われます。</p>
 <p><button class="btn ghost" type="button" onclick="window.print()">この比較を印刷・保存</button></p>
 </div>
-<h2>まず無料から始めるなら</h2>
-<p>この計算機が計算するのは<strong>有料プラン</strong>です — ただし5つのCRMのうち2つには、始める価値のある無料枠があります：<a href="/ja/software/hubspot-pricing/">HubSpot Sales Hub</a> — ユーザー2人まで、連絡先無制限 · <a href="/ja/software/zoho-pricing/">Zoho CRM</a> — ユーザー3人まで永久無料。Pipedrive、Freshsales、Closeはトライアルのみ。1〜3席なら、無料枠だけで足りるかもしれません。</p>
-<h2>チーム規模で比べる</h2>
-<p><a href="/ja/software/crm/">CRM比較</a>では初年度合計を1 / 5 / 10 / 25席で表にしています。直接対決：<a href="/ja/software/vs/hubspot-vs-pipedrive/">HubSpot vs Pipedrive</a> · <a href="/ja/software/vs/pipedrive-vs-zoho/">Pipedrive vs Zoho</a> · <a href="/ja/software/vs/hubspot-vs-close/">HubSpot vs Close</a>。初めてのCRM選びは<a href="/ja/software/best-crm-for-small-business/">中小事業者向けCRM、数字で選ぶ</a>へ。</p>
-<h2>知っておきたい言葉</h2>
+<h2>無料プランから始める場合</h2>
+<p>この計算機が計算するのは<strong>有料プラン</strong>です — ただし5つのCRMのうち2つには、試す価値のある無料枠があります：<a href="/ja/software/hubspot-pricing/">HubSpot Sales Hub</a> — ユーザー2人まで、連絡先無制限 · <a href="/ja/software/zoho-pricing/">Zoho CRM</a> — ユーザー3人まで無料。Pipedrive、Freshsales、Closeはトライアルのみ。1〜3席なら、無料枠だけで足りるかもしれません。</p>
+<h2>チーム規模別に比べる</h2>
+<p><a href="/ja/software/crm/">CRM比較</a>では初年度合計を1 / 5 / 10 / 25席で表にしています。一対一の比較：<a href="/ja/software/vs/hubspot-vs-pipedrive/">HubSpot vs Pipedrive</a> · <a href="/ja/software/vs/pipedrive-vs-zoho/">Pipedrive vs Zoho</a> · <a href="/ja/software/vs/hubspot-vs-close/">HubSpot vs Close</a>。初めてのCRM選びは<a href="/ja/software/best-crm-for-small-business/">中小事業者向けCRM、数字で選ぶ</a>へ。</p>
+<h2>用語の説明</h2>
 <div class="glossary">
 <p><strong>席。</strong>チームメンバー1人分のライセンス。合計は席単価×人数で、各プランの最低席数と上限を守って計算します。</p>
 <p><strong>導入費用。</strong>必須の初期設定費用 — HubSpotはProfessionalで$1,500、Enterpriseで$3,500を取ります。上の初年度と3年の合計にはすでに含まれています。</p>
-<p><strong>条件に合う最安プラン。</strong>あなたのチーム規模を許容する、いちばん安いプラン。たとえばClose Soloは1ユーザーまで — 2席と入れると候補から外れます。</p>
+<p><strong>条件を満たす最安プラン。</strong>チーム規模に対応する、いちばん安いプラン。たとえばClose Soloは1ユーザーまで — 2席と入れると候補から外れます。</p>
 </div>
-<h2>席単価が残すもの</h2>
+<h2>席単価だけでは見えない費用</h2>
 <p><strong>導入費用。</strong>HubSpotはProfessional（$1,500）とEnterprise（$3,500）に必須の初期導入費用を課します。上の初年度と3年の合計には含まれています — ほとんどの比較サイトはこれを省いています。</p>
 <p><strong>席の種類。</strong>HubSpotはSales Seatsの横に安いCore Seatsを売っているため、混成チームは全員Sales Seatsの数字より安くなります。CloseのSoloプランは1ユーザーまでなので、2席以上を入れると計算機は自動で候補から外します。</p>
 <p><strong>未公開の価格は未公開のまま。</strong>Zohoの月額課金の米ドル料率とHubSpot Enterpriseの月額料率は、ベンダーの料金ページにありません — 月額課金を選ぶと、それらの行には月額の数字が出ず、参考として年額課金の価格を添えた注記だけが出ます。</p>
-<p><strong>monday CRM</strong>は請求国別の価格で、日本からは円建て価格が表示されたため、この米ドル計算機には入れていません。全表は<a href="/ja/software/monday-pricing/">mondayの料金ページ</a>にあります。</p>
+<p><strong>monday CRM</strong>は請求国別の価格で、日本からは円建て価格が表示されたため、この米ドル計算機には入れていません。料金表全体は<a href="/ja/software/monday-pricing/">mondayの料金ページ</a>にあります。</p>
 
-<script src="/assets/saas-data.js?v=logo20261208"></script>
-<script src="/assets/pricing.js?v=logo20261208"></script>
+<script src="/assets/saas-data.js?v=copy20261208"></script>
+<script src="/assets/pricing.js?v=copy20261208"></script>
 <script>
 (function(){
   var D = window.SAAS_DATA.crm, E = window.PricingEngine;
@@ -121,7 +121,7 @@
         return '<tr><td><a href="/ja/software/'+r.id+'-pricing/"><strong>'+r.name+'</strong></a><br><span class="hint">'+note+' <a href="/ja/software/'+r.id+'-pricing/">料金ページ</a>を見る。</span></td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>';
       }
       var isBest = minAnnual !== null && Math.abs(r.cost.annualTotal - minAnnual) < 0.005;
-      var note = r.cost.oneTime ? '<br><span class="hint">初期導入費用 '+E.fmt(r.cost.oneTime)+'（一度のみ）を含む</span>' : '';
+      var note = r.cost.oneTime ? '<br><span class="hint">初期導入費用 '+E.fmt(r.cost.oneTime)+'（初回のみ）を含む</span>' : '';
       return '<tr'+(isBest?' class="best"':'')+'><td><a href="/ja/software/'+r.id+'-pricing/"><strong>'+r.name+'</strong></a><br><span class="hint">'+r.cost.plan+'プラン'+(r.fb === 'monthly' ? ' · 月額課金（年額の公開価格なし）' : '')+'</span></td>' +
         '<td class="num">'+E.fmt(r.cost.monthly)+'</td><td class="num">'+E.fmt(r.cost.annualTotal)+note+'</td><td class="num">'+E.fmt(r.cost.threeYear)+'</td></tr>';
     }).join('');
@@ -131,7 +131,7 @@
         var t = Object.assign({id:id}, D[id]);
         var rows = E.allPlans(t, 0, s, billing).map(function(p){
           if (!p.fits) return '<tr><td>'+p.plan+'</td><td colspan="3" class="hint">'+(p.reason === 'price' ? 'この請求期間の公開価格はありません。' : 'この人数ではプランの上限を超えています。')+'</td></tr>';
-          return '<tr><td>'+p.plan+(p.oneTime ? '<br><span class="hint">初期導入費用 '+E.fmt(p.oneTime)+'（一度のみ）を含む</span>' : '')+'</td><td class="num">'+E.fmt(p.monthly)+'</td><td class="num">'+E.fmt(p.annualTotal)+'</td><td class="num">'+E.fmt(p.threeYear)+'</td></tr>';
+          return '<tr><td>'+p.plan+(p.oneTime ? '<br><span class="hint">初期導入費用 '+E.fmt(p.oneTime)+'（初回のみ）を含む</span>' : '')+'</td><td class="num">'+E.fmt(p.monthly)+'</td><td class="num">'+E.fmt(p.annualTotal)+'</td><td class="num">'+E.fmt(p.threeYear)+'</td></tr>';
         }).join('');
         return '<h3>'+t.name+'</h3><table class="fees"><tr><th>プラン</th><th class="num">月額</th><th class="num">初年度</th><th class="num">3年</th></tr>'+rows+'</table>';
       }).join('');
@@ -153,7 +153,7 @@
 
 </main>
 <footer class="site-footer"><div class="in">
-<h2>このスイートの全計算機</h2>
+<h2>計算機の一覧</h2>
 <nav class="foot-links">
 <a href="/ja/ebay-fee-calculator/">eBay手数料計算機</a>
 <a href="/ja/ebay-profit-calculator/">eBay利益計算機</a>
@@ -209,11 +209,11 @@
 <a href="/ja/disclosure/">広告と収益について</a>
 <a href="/ja/privacy/">プライバシーポリシー</a>
 </nav>
-<p class="disclaimer"><strong>免責：</strong>結果は計画用の見積もりです。価格は変わり、ベンダーのプロモーションは反映していません。契約前に必ずベンダーの公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月23日に各ベンダーの公式料金ページで確認しました。</p>
-<p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
-<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
+<p class="disclaimer"><strong>免責事項：</strong>計算結果は、価格設定の参考としてご利用ください。価格は変更される場合があり、キャンペーン価格は反映していません。契約前に、必ず公式料金ページで最終価格を確認してください。このページのソフトウェア価格は、2026年11月23日に各社の公式料金ページで確認しました。</p>
+<p class="disclaimer site-legal"><strong>提携関係：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
+<p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営しています。</p>
 </div></footer>
-<script src="/assets/nav.js?v=logo20261208" defer></script>
-<script src="/assets/events.js?v=logo20261208" defer></script>
+<script src="/assets/nav.js?v=copy20261208" defer></script>
+<script src="/assets/events.js?v=copy20261208" defer></script>
 </body>
 </html>

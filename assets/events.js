@@ -117,7 +117,7 @@
     var id = esc(d.id || "");
     box.innerHTML =
       '<div class="vendor-cta" data-cta-vendor="' + id + '">' +
-      '<div class="vendor-cta-body"><strong>' + (ja ? "次の一手：" : "Next step:") + "</strong> " +
+      '<div class="vendor-cta-body"><strong>' + (ja ? "次のステップ：" : "Next step:") + "</strong> " +
       (ja
         ? "この条件で最安は " + name + " でした。公式料金ページで最終価格と申込み条件を確認できます。"
         : "The cheapest fit for these numbers is " + name + ". Check the final price and signup terms on the official pricing page.") +
