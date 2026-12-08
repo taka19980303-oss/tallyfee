@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI API料金比較 — OpenAI・Claude・Geminiのトークン単価 | Fee Calculator Suite</title>
+<title>AI API料金比較 — Claude・OpenAI・Geminiのトークン単価と月額 | Fee Calculator Suite</title>
 <meta name="description" content="OpenAI・Claude・GeminiのAPI料金をトークン単価で比較：入力・キャッシュ・出力の単価、バッチ割引、告知済みの値上げまで、公式料金ページで確認済み。">
 <link rel="canonical" href="https://tallyfee.com/ja/software/ai-api/">
 <link rel="alternate" hreflang="en" href="https://tallyfee.com/software/ai-api/">
@@ -15,14 +15,15 @@
 <script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=aiapi20261201">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
-<meta property="og:title" content="AI API料金比較 — OpenAI・Claude・Geminiのトークン単価 | Fee Calculator Suite">
+<meta property="og:title" content="AI API料金比較 — Claude・OpenAI・Geminiのトークン単価と月額 | Fee Calculator Suite">
 <meta property="og:description" content="OpenAI・Claude・GeminiのAPI料金をトークン単価で比較：入力・キャッシュ・出力の単価、バッチ割引、告知済みの値上げまで、公式料金ページで確認済み。">
 <meta property="og:url" content="https://tallyfee.com/ja/software/ai-api/">
 <meta property="og:image" content="https://tallyfee.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="AI API料金比較 — OpenAI・Claude・Geminiのトークン単価 | Fee Calculator Suite">
+<meta name="twitter:title" content="AI API料金比較 — Claude・OpenAI・Geminiのトークン単価と月額 | Fee Calculator Suite">
 <meta name="twitter:description" content="OpenAI・Claude・GeminiのAPI料金をトークン単価で比較：入力・キャッシュ・出力の単価、バッチ割引、告知済みの値上げまで、公式料金ページで確認済み。">
 <meta name="twitter:image" content="https://tallyfee.com/assets/og.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Claude APIとOpenAI API、どちらが安いですか？", "acceptedAnswer": {"@type": "Answer", "text": "基準ワークロード（月10万リクエスト、平均入力1,500トークン・出力500トークン、入力の40%がキャッシュ）では、Claudeの最安現行モデルClaude Haiku 5.5が月額$34.60、OpenAIの最安現行モデルGPT-6.2 Solが月額$686.00です。トークンの形で答えは変わるため、正確な数字は<a href=\"/software/ai-api-cost-calculator/\">AI APIコスト計算機</a>でどうぞ。"}}, {"@type": "Question", "name": "AI APIは月いくらかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "基準ワークロードでは、3社の最安現行モデルは月額$34.60から月額$686.00の範囲です。リクエスト数が10倍になれば月額もほぼ10倍になります — 各プロバイダーのページに月1万・10万・100万リクエストの具体例があります。"}}]}</script>
 </head>
 <body>
 <header class="site-header"><div class="in">
@@ -41,7 +42,7 @@
 <h2>プロバイダー別</h2>
 <div class="grid">
 <a class="tile" href="/ja/software/openai-api-pricing/"><div class="t-name">OpenAI APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはGPT-6.2 Sol、月額$686.00。全モデルの単価表はこちら。</div></a>
-<a class="tile" href="/ja/software/claude-api-pricing/"><div class="t-name">Anthropic APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはClaude Haiku 5.5、月額$34.60。全モデルの単価表はこちら。</div></a>
+<a class="tile" href="/ja/software/claude-api-pricing/"><div class="t-name">Claude APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはClaude Haiku 5.5、月額$34.60。全モデルの単価表はこちら。</div></a>
 <a class="tile" href="/ja/software/gemini-api-pricing/"><div class="t-name">Google Gemini APIの料金</div><div class="t-rate">基準ワークロード（月10万リクエスト）で最安の現行モデルはGemini 3.8 Flash、月額$259.50。全モデルの単価表はこちら。</div></a>
 </div>
 <h2>現行モデルの単価（安い順）</h2>
@@ -56,6 +57,7 @@
 <p><a class="btn" href="/ja/software/ai-api-cost-calculator/">AI APIコスト計算機を開く</a> <a class="btn ghost" href="/ja/software/guides/ai-api-pricing-explained/">AI API料金の仕組みを読む</a></p>
 <h2>この表に入れていないもの</h2>
 <p>長コンテキストの追加料金、キャッシュ書き込み料、Geminiのキャッシュ保管料とグラウンディング料金、地域処理の上乗せは、モデルごとの単価表には混ぜていません。各プロバイダーのページと<a href="/ja/software/guides/ai-api-pricing-explained/">解説ガイド</a>に明記しています。</p>
+<h2>よくある質問</h2><div class="faq"><details><summary>Claude APIとOpenAI API、どちらが安いですか？</summary><p>基準ワークロード（月10万リクエスト、平均入力1,500トークン・出力500トークン、入力の40%がキャッシュ）では、Claudeの最安現行モデルClaude Haiku 5.5が月額$34.60、OpenAIの最安現行モデルGPT-6.2 Solが月額$686.00です。トークンの形で答えは変わるため、正確な数字は<a href="/ja/software/ai-api-cost-calculator/">AI APIコスト計算機</a>でどうぞ。</p></details><details><summary>AI APIは月いくらかかりますか？</summary><p>基準ワークロードでは、3社の最安現行モデルは月額$34.60から月額$686.00の範囲です。リクエスト数が10倍になれば月額もほぼ10倍になります — 各プロバイダーのページに月1万・10万・100万リクエストの具体例があります。</p></details></div>
 
 </main>
 <footer class="site-footer"><div class="in">
