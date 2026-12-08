@@ -14,7 +14,8 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<script>document.documentElement.classList.add('js')</script><link rel="stylesheet" href="/assets/style.css?v=aiapi20261201">
+<script>document.documentElement.classList.add('js')</script><link rel="preload" as="image" href="/assets/img-home.svg" fetchpriority="high">
+<link rel="stylesheet" href="/assets/style.css?v=hero20261208">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Fee Calculator Suite">
 <meta property="og:title" content="tallyfee — マーケットプレイス手数料・KDP印税・ソフトウェア料金・AI API料金の計算機">
@@ -35,10 +36,14 @@
 </nav></div></header>
 <main class="wrap">
 
-<div class="hero"><div class="hero-grid"><div><h1>手数料・印税・<span class="nb">ソフトウェア</span>料金を、<span class="nb">公式情報</span>で計算する</h1>
-<p class="lede">tallyfeeは、小規模事業者の「払うお金」を計算するツール集です：<strong>マーケットプレイスの販売手数料</strong>、<strong>Amazon KDPの印税</strong>、そして<strong>連絡先課金・席課金のソフトウェア料金</strong>（メール配信・CRM）と<strong>AI API料金（トークン課金）</strong>。料率も価格も、すべて各社・各プラットフォームの公式ページで読み取り、確認日を明記しています — スクレイプした定価や古い料率表は使いません。</p>
-<div class="badge-band"><span class="pill">✓ 公式で確認済み</span><span>マーケットプレイス料率 <strong>2026年11月18日</strong> ・ KDPルール <strong>2026年11月23日</strong> ・ ソフトウェア価格 <strong>2026年11月23日</strong> ・ AI API料金 <strong>2026年11月24日</strong>。料率が変われば、<a href="/ja/fee-changes/">料率変更履歴</a>に記録されます（<a href="/feed.xml">RSSフィード</a>でも配信しています）。</span></div>
-<p><a class="btn" href="#marketplace">8プラットフォームを自分の数字で比較する</a></p>
+<div class="hero hero-home">
+<div class="hero-visual"><img src="/assets/img-home.svg" width="1200" height="461" alt="発送待ちの荷物とノートPC・電卓・コイン — マーケットプレイス手数料のイメージ" loading="eager" fetchpriority="high" decoding="async">
+<div class="hero-copy"><p class="hero-kicker">手数料・料金の計算機</p>
+<h1>手数料も、料金も。<br><span class="hero-accent">公式</span>で確認済み。</h1></div></div>
+<div class="hero-grid hero-under"><div>
+<p class="lede"><strong class="nb">マーケットプレイス手数料</strong>、<strong class="nb">KDP印税</strong>、<strong class="nb">ソフトウェア</strong>と<strong class="nb">AI APIの料金</strong>。すべて公式ページで確認し、確認日を明記しています。</p>
+<div class="badge-band"><span class="pill">✓ 公式で確認済み</span><span>マーケットプレイス <strong>11月18日</strong> ・ KDP <strong>11月23日</strong> ・ ソフトウェア <strong>11月23日</strong> ・ AI API <strong>11月24日</strong>（2026年）・ <a href="/ja/fee-changes/">料率変更履歴</a>（<a href="/feed.xml">RSS</a>）</span></div>
+<p class="hero-cta"><a class="btn" href="#marketplace">8プラットフォームを自分の数字で比較する</a></p>
 </div>
 <div class="receipt"><h3>$50の販売、お金の行き先 — eBay</h3>
 <p class="r-sub">買い手の支払いは$55.00（商品$50＋送料$5）— 下の比較ツールの初期条件です。</p>
@@ -49,7 +54,6 @@
 <div class="r-row total"><span>純利益（税引前）</span><b>$21.12</b></div>
 <p class="r-foot">同じ販売でも、プラットフォームごとに残り方は変わります — <a href="#marketplace">あなたの数字で計算する</a>。</p></div>
 </div></div>
-<figure style="margin:20px 0 8px;max-width:900px"><img src="/assets/img-home.svg" width="1200" height="461" alt="マーケットプレイス手数料を表す荷物・電卓・グラフのイラスト" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:6px"></figure>
 <h2>払っているものから選ぶ</h2>
 <div class="grid entrance">
 <a class="tile" href="/ja/marketplace-fees-compared/"><div class="t-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/><circle cx="7.5" cy="7.5" r="1.2" fill="currentColor" stroke="none"/></svg></div><div class="t-kicker">販売手数料</div><div class="t-name">マーケットプレイス手数料・利益計算機</div><div class="t-rate">eBay、Etsy、Amazon、Mercari、TikTok Shopなど — 1件の売上から実際にいくら残るかを、手数料ごとに計算。</div><div class="t-links">8プラットフォーム比較 · バッチ＋CSV · 料率変更履歴</div></a>
@@ -185,9 +189,9 @@
 <p class="disclaimer site-legal"><strong>非提携：</strong>本サイトは、eBay、Etsy、Amazonその他本サイトに記載の各プラットフォーム・ベンダーとは提携していません。各名称は各社の商標です。</p>
 <p class="disclaimer site-legal">運営者：小倉 嵩弘（Takahiro Ogura）。個人で運営する独立したプロジェクトです。</p>
 </div></footer>
-<script src="/assets/engines.js?v=aiapi20261201"></script>
-<script src="/assets/calc.js?v=aiapi20261201"></script>
-<script src="/assets/nav.js?v=aiapi20261201" defer></script>
-<script src="/assets/events.js?v=aiapi20261201" defer></script>
+<script src="/assets/engines.js?v=hero20261208"></script>
+<script src="/assets/calc.js?v=hero20261208"></script>
+<script src="/assets/nav.js?v=hero20261208" defer></script>
+<script src="/assets/events.js?v=hero20261208" defer></script>
 </body>
 </html>
